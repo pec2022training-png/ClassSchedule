@@ -4,20 +4,97 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="年度課程安排協作表，共同規劃每月的培訓課程。">
-<title>年度課程安排協作表 v1.3</title>
+<title>年度課程安排協作表 v1.4</title>
 <meta name="referrer" content="no-referrer">
 <style>
 :root{--bg:#f3f6fa;--surface:#fff;--ink:#202e40;--muted:#64748b;--line:#dce3ec;--blue:#235fb3;--navy:#19365a;--light:#e8f0fb;--green:#13805a;--danger:#ae3939;--shadow:0 10px 30px #263b5510;font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);font-size:15px}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);min-width:320px}button,input,select,textarea{font:inherit}button{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);background:#fff;border-radius:7px;padding:9px 12px;color:var(--ink);font-weight:650;white-space:nowrap}button:hover{background:#eef4fb;border-color:#96b2d9}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #aac9fc;outline-offset:2px}button:disabled{opacity:.4;cursor:not-allowed}button.primary{border-color:var(--blue);background:var(--blue);color:white}button.primary:hover{background:#194d96}button.danger{color:var(--danger)}.icon{width:18px;height:18px;display:inline-block;vertical-align:middle;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;flex-shrink:0}.topbar{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;gap:16px}.brand{display:flex;align-items:center;gap:13px}.logo{width:42px;height:42px;display:grid;place-items:center;background:var(--navy);color:white;border-radius:10px}.logo .icon{width:24px;height:24px}.brand h1{font-size:1.15rem;margin:0;letter-spacing:.015em;font-weight:800}.brand p{font-size:13px;margin:4px 0 0;color:var(--muted)}.user{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px}.avatar{height:36px;width:36px;display:grid;place-items:center;background:var(--light);color:var(--blue);border-radius:50%;font-weight:750}.main{max-width:1920px;margin:auto;padding:27px 30px 24px}.intro{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}.eyebrow{font-size:13px;letter-spacing:.11em;font-weight:800;color:var(--blue);margin-bottom:7px}.intro h2{font-size:30px;letter-spacing:-.025em;margin:0 0 6px}.intro p{margin:0;color:var(--muted);line-height:1.65}.actions{display:flex;flex-wrap:wrap;justify-content:end;gap:8px}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:20px}.stat{background:white;border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 3px 12px #18375404}.stat small{color:var(--muted);font-size:14px}.stat strong{display:block;font-size:28px;line-height:1.15;margin-top:5px;font-weight:780;color:var(--navy);font-variant-numeric:tabular-nums}.stat-icon{width:42px;height:42px;border-radius:10px;background:#ebf2fd;display:grid;place-items:center;color:var(--blue)}.stat-icon .icon{width:22px;height:22px}.panel{border:1px solid var(--line);border-radius:12px;background:white;box-shadow:var(--shadow);overflow:hidden}.toolbar{padding:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);flex-wrap:wrap}.filters,.utility{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.year-box{display:flex;align-items:center;background:#f5f7fb;border:1px solid var(--line);border-radius:7px;overflow:hidden}.year-box button{border:none;background:transparent;padding:9px}.year-box select{appearance:none;background:transparent;border:none;text-align:center;font-weight:750;padding:8px 6px;color:var(--navy);cursor:pointer}.search{display:flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:7px;color:var(--muted);background:#fff;padding:0 10px}.search input{border:none;outline:none!important;height:39px;width:180px;color:var(--ink);min-width:0}.sync{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--muted);padding:4px 6px}.dot{width:8px;height:8px;border-radius:50%;background:#94a3b8;flex-shrink:0}.dot.good{background:#159461}.dot.bad{background:#cf6543}.scroll{overflow:auto;max-height:calc(100dvh - 315px);min-height:280px;scrollbar-color:#b3c3d9 #eef2f7;overscroll-behavior:contain}table{border-collapse:separate;border-spacing:0;table-layout:fixed;width:100%;min-width:1450px}.headcol{width:250px}thead th{position:sticky;top:0;z-index:3;background:#f2f6fc;color:var(--navy);text-align:center;padding:13px 5px 10px;border-bottom:1px solid var(--line);border-right:1px solid #e0e8f3;white-space:nowrap;font-size:14px}.month-label{font-weight:800;font-size:15px}.month-count{color:var(--muted);font-size:12px;display:block;margin-top:3px;font-weight:500}.quarter-2,.quarter-4{background:#edf3fb}thead th:first-child{z-index:5;text-align:left;padding-left:17px;left:0;background:#e8eff9}tbody td{vertical-align:top;border-right:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:7px;min-height:88px}tbody tr:nth-child(even) td:not(:first-child){background:#fafcfe}.rowhead{position:sticky;left:0;z-index:2;box-shadow:3px 0 7px #172e5010;background:#fff;padding:12px 11px!important;border-right:1px solid #ccd9e9!important}tbody tr:nth-child(even) .rowhead{background:#f7f9fc}.row-line{display:flex;align-items:flex-start;gap:9px}.row-num{font-size:12px;color:#7d8fa9;background:#edf2f8;border-radius:5px;display:flex;align-items:center;justify-content:center;min-width:24px;height:24px;padding:0 4px;font-weight:750}.row-title{font-size:15px;font-weight:780;line-height:1.5;overflow-wrap:anywhere}.row-owner{font-size:13px;color:var(--muted);line-height:1.5;margin-top:3px;overflow-wrap:anywhere}.row-tools{display:flex;gap:4px;margin-top:10px;padding-left:32px;flex-wrap:wrap}.mini{padding:4px 6px;gap:3px;height:29px;font-size:12px;color:#546780;border-color:#e0e6ef}.mini .icon{width:14px;height:14px}.cards{display:flex;flex-direction:column;gap:5px;min-height:64px}.course{white-space:normal;text-align:left;display:block;width:100%;padding:8px 8px 8px 9px;border:1px solid #cddff7;border-left:3px solid #2f70c5;border-radius:6px;background:#edf5ff;color:#204b87;font-size:14px;font-weight:650;line-height:1.4;overflow-wrap:anywhere}.course:hover{background:#e0eeff}.course small{display:block;font-size:11px;margin-top:3px;font-weight:500;color:#6680a2}.add-cell{border:1px dashed #d1ddec;background:transparent;color:#8094af;font-size:12px;font-weight:600;width:100%;min-height:32px;padding:5px;white-space:normal}.add-cell:hover{border-color:#78a5de;background:#edf5ff;color:var(--blue)}.add-cell .icon{width:14px;height:14px}.empty{padding:50px 20px;min-height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center}.empty-icon{display:grid;place-items:center;width:64px;height:64px;background:#ebf2fc;border-radius:16px;color:#6188bd}.empty-icon .icon{width:33px;height:33px}.empty h3{margin:3px 0 0;font-size:20px}.empty p{margin:0;color:var(--muted);line-height:1.7}.empty button{margin-top:7px}.foot{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;font-size:13px;color:var(--muted);background:#fbfcfe;flex-wrap:wrap}.legend{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.swatch{width:11px;height:11px;background:#e2edff;border:1px solid #9abce9;border-radius:3px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:20;background:#223954;color:#fff;border-radius:9px;padding:13px 19px;box-shadow:0 12px 32px #102b4540;max-width:calc(100vw - 28px);font-size:14px;line-height:1.55}.toast[hidden]{display:none}.toast.error{background:#9c3737}dialog{border:1px solid var(--line);border-radius:14px;padding:0;width:min(520px,calc(100% - 28px));box-shadow:0 24px 80px #0e243d44;color:var(--ink);max-height:90vh}dialog::backdrop{background:#10263c66}dialog.wide{width:min(900px,calc(100% - 28px))}.modal-header{display:flex;align-items:center;justify-content:space-between;padding:20px 22px;border-bottom:1px solid var(--line);gap:12px}.modal-header h3{margin:0;font-size:19px}.close{font-size:23px;padding:3px 10px;font-weight:400;border:none;color:var(--muted)}.modal-body{padding:20px 22px;display:flex;flex-direction:column;gap:15px}.modal-body label{font-size:14px;font-weight:700;display:flex;flex-direction:column;gap:7px}.modal-body input,.modal-body textarea,.modal-body select{width:100%;border:1px solid #cbd6e4;border-radius:7px;padding:10px 12px;background:white;color:var(--ink)}textarea{min-height:80px;resize:vertical}.hint{font-size:13px;color:var(--muted);line-height:1.65;margin:0}.modal-footer{padding:14px 22px;background:#f8fafc;border-top:1px solid var(--line);display:flex;gap:8px;align-items:center;justify-content:flex-end;flex-wrap:wrap}.spacer{flex:1}.history-list{max-height:55vh;overflow:auto;display:flex;flex-direction:column;gap:8px}.history-entry{display:flex;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:8px;line-height:1.45}.history-entry strong{display:block;overflow-wrap:anywhere}.history-entry small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.pill{font-size:12px;border-radius:6px;padding:4px 7px;background:#e8effa;color:#45638e;font-weight:700;white-space:nowrap}.pill.archive{background:#fff0e9;color:#a84c30}.error-text{background:#fceeee;color:#a13a3a;line-height:1.5;padding:10px;border-radius:6px;font-size:14px}.site-footer{text-align:center;color:#8190a4;font-size:12px;margin-top:18px}.only-print{display:none}@media(max-width:780px){.topbar{padding:12px 15px;height:auto}.brand h1{font-size:16px}.brand p{font-size:12px}.user-name{display:none}.main{padding:20px 12px}.intro{align-items:start;flex-direction:column}.intro h2{font-size:25px}.actions{justify-content:start}.stats{gap:7px}.stat{padding:11px;align-items:start}.stat strong{font-size:23px}.stat small{font-size:12px}.stat-icon{display:none}.toolbar{padding:12px}.search input{width:136px}.utility{width:100%;justify-content:space-between}.scroll{max-height:65dvh}.headcol{width:205px}table{min-width:1410px}.row-tools{padding-left:0}.row-num{min-width:22px}.modal-body,.modal-header,.modal-footer{padding:16px}.history-entry{align-items:flex-start;flex-wrap:wrap}.foot{font-size:12px}}@media print{body{background:white}.topbar,.actions,.stats,.toolbar,.foot,.site-footer,.row-tools,.add-cell,.toast{display:none!important}.main{padding:0;max-width:none}.intro{margin-bottom:10px}.panel{box-shadow:none;border:none}.scroll{overflow:visible;max-height:none;min-height:0}table{min-width:0;width:100%;font-size:10px;table-layout:fixed}.headcol{width:14%}.rowhead,thead th{position:static;box-shadow:none}.course{font-size:9px;padding:3px;background:white!important;color:black;border:1px solid #bbb}.row-title,.month-label{font-size:10px}.row-owner,.month-count{font-size:8px}tbody td{padding:3px}.rowhead{padding:5px!important}.row-num{display:none}.cards{min-height:30px}.intro p{display:none}@page{size:A3 landscape;margin:10mm}}
+
+/* v1.4 schedule-view only — no data or security changes. */
+.panel{display:flex;flex-direction:column}
+.view-tools{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.view-toggle{background:#eaf2fe;color:#174d97;border:1px solid #abc6ed;font-weight:760}
+.view-toggle:hover,.view-toggle[aria-pressed="true"]{background:#235fb3;color:#fff;border-color:#235fb3}
+.zoom-group{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:7px;overflow:hidden;background:#f8fafd;white-space:nowrap}
+.zoom-group button{min-width:34px;padding:8px 9px;border:0;border-radius:0;background:transparent;height:39px}
+.zoom-group button:hover{background:#e3efff}
+.zoom-group .zoom-label{min-width:61px;text-align:center;font-variant-numeric:tabular-nums;font-size:13px;font-weight:750;color:var(--navy);padding:0 5px}
+.zoom-group button:disabled{opacity:.45}
+#grid-fit,#grid-density{font-size:13px;padding:8px 10px}
+#grid-density[aria-pressed="true"],#grid-fit[aria-pressed="true"]{border-color:#84a6d6;background:#eaf2fe;color:#235fb3}
+#calendar{zoom:var(--calendar-scale,1);width:100%;min-width:1450px}
+#calendar col.headcol{width:250px}
+#table-scroll{position:relative;min-height:280px;overscroll-behavior:contain;scrollbar-gutter:auto}
+.focus-bar{display:none}
+.focus-title{display:flex;align-items:center;gap:10px;min-width:0}
+.focus-mark{background:#214f91;color:#fff;display:grid;place-items:center;width:34px;height:34px;border-radius:7px;flex-shrink:0}
+.focus-title h2{font-size:19px;margin:0;color:var(--navy);white-space:nowrap}
+.focus-summary{font-size:13px;color:var(--muted);line-height:1.5;font-weight:550}
+.focus-actions{display:flex;gap:7px;align-items:center;flex-wrap:wrap;justify-content:flex-end}
+.focus-actions button{font-size:14px;padding:8px 11px}
+body.table-focus{overflow:hidden}
+body.table-focus .topbar,body.table-focus .intro,body.table-focus .stats,body.table-focus .site-footer{display:none}
+body.table-focus .main{padding:0;max-width:none}
+body.table-focus #planner-panel{position:fixed;inset:0;height:100dvh;max-height:100dvh;width:100%;z-index:10;border-radius:0;border:0;box-shadow:none;display:flex;flex-direction:column;background:#fff}
+body.table-focus #planner-panel .focus-bar{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 15px;background:#f7faff;border-bottom:1px solid var(--line);flex-shrink:0;flex-wrap:wrap}
+body.table-focus #planner-panel .toolbar{padding:9px 15px;gap:8px;flex-shrink:0}
+body.table-focus #table-scroll{flex:1 1 auto;min-height:0;height:auto;max-height:none;overflow:auto}
+body.table-focus .foot{flex-shrink:0;padding:8px 15px}
+body.table-focus table thead th{top:0}
+#planner-panel.grid-compact .rowhead{padding:7px 9px!important}
+#planner-panel.grid-compact .row-tools{margin-top:5px;gap:3px;padding-left:28px}
+#planner-panel.grid-compact .row-tools .mini{height:25px;padding:3px 5px}
+#planner-panel.grid-compact .row-title{line-height:1.35}
+#planner-panel.grid-compact .row-owner{font-size:12px;margin-top:1px;line-height:1.3}
+#planner-panel.grid-compact .row-num{height:21px;min-width:21px}
+#planner-panel.grid-compact .row-line{gap:7px}
+#planner-panel.grid-compact tbody td{padding:5px}
+#planner-panel.grid-compact .cards{min-height:40px;gap:4px}
+#planner-panel.grid-compact .add-cell{min-height:25px;padding:3px 5px;font-size:12px}
+#planner-panel.grid-compact .course{padding:5px 6px 5px 8px;font-size:14px;line-height:1.35}
+#planner-panel.grid-compact thead th{padding:8px 4px 6px}
+#planner-panel.grid-compact .month-count{margin-top:1px}
+@media(max-width:780px){
+ .view-tools{width:100%;gap:5px}
+ .view-tools button{font-size:12px}
+ #focus-title{font-size:17px}
+ .focus-summary{font-size:12px}
+ body.table-focus #planner-panel .focus-bar{padding:8px 10px;gap:7px}
+ body.table-focus #planner-panel .toolbar{padding:8px 10px}
+ .focus-actions{justify-content:start;gap:5px}
+ .focus-actions button{font-size:12px;padding:6px 8px}
+ body.table-focus .foot{padding:7px 10px}
+ #calendar col.headcol{width:205px}
+}
+@media print{
+ body.table-focus{overflow:visible!important}
+ body.table-focus .intro{display:block!important}
+ body.table-focus #planner-panel{position:static!important;inset:auto!important;height:auto!important;max-height:none!important;width:100%!important;display:block!important}
+ body.table-focus #table-scroll,#table-scroll{display:block!important;overflow:visible!important;height:auto!important;max-height:none!important;min-height:0!important}
+ .focus-bar,.view-tools{display:none!important}
+ #calendar{zoom:1!important;min-width:0!important;width:100%!important}
+ #calendar col.headcol{width:14%!important}
+ #planner-panel .rowhead{padding:5px!important}
+}
+
 </style>
 </head>
 <body>
 <header class="topbar"><div class="brand"><div class="logo" id="logo"></div><div><h1>年度課程安排協作表</h1><p>培訓規劃工作區</p></div></div><div class="user"><div class="avatar" id="avatar">協</div><span id="user-name" class="user-name">協作者</span></div></header>
 <main class="main"><div class="intro"><div><div class="eyebrow">ANNUAL TRAINING PLAN</div><h2><span id="year-title">2027</span> 年度課程計畫</h2><p>依課程體系與月份共同安排課程，讓年度培訓規劃一目了然。</p></div><div class="actions"><button id="backup">資料備份</button><button id="share"></button><button id="add-row" class="primary"></button></div></div>
 <div class="stats"><div class="stat"><div><small>課程體系</small><strong id="row-count">—</strong></div><span class="stat-icon" id="stat-row"></span></div><div class="stat"><div><small>年度課程總數</small><strong id="course-count">—</strong></div><span class="stat-icon" id="stat-course"></span></div><div class="stat"><div><small>已安排月份</small><strong id="month-count">—</strong></div><span class="stat-icon" id="stat-month"></span></div></div>
-<section class="panel"><div class="toolbar"><div class="filters"><div class="year-box"><button id="prev-year" title="前一年" aria-label="前一年"></button><select id="year-select" aria-label="選擇年度"></select><button id="next-year" title="後一年" aria-label="後一年"></button></div><div class="search"><span id="search-icon"></span><input id="search" placeholder="搜尋體系、負責人、課程" aria-label="搜尋"></div><select id="owner-filter" aria-label="篩選負責人" style="max-width:165px;padding:9px;border:1px solid var(--line);border-radius:7px;color:var(--ink);background:white"><option value="">全部負責人</option></select></div><div class="utility"><div class="sync" aria-live="polite"><span id="sync-dot" class="dot"></span><span id="sync-text">正在載入</span></div><button id="refresh" title="立即同步" aria-label="立即同步"></button><button id="history"></button><button id="export"></button><button id="print" title="列印" aria-label="列印"></button></div></div>
+<section class="panel" id="planner-panel">
+<div class="focus-bar" aria-label="排程表全畫面工具列">
+  <div class="focus-title"><span class="focus-mark" id="focus-icon"></span><div><h2 id="focus-title">年度課程計畫｜全螢幕總覽</h2><div class="focus-summary" id="focus-summary">完整年度排程</div></div></div>
+  <div class="focus-actions"><button id="focus-add" class="primary"></button><button id="focus-backup"></button><button id="focus-settings"></button><button id="native-fullscreen" aria-label="瀏覽器全螢幕"></button><button id="focus-exit" class="view-toggle">返回一般畫面</button></div>
+</div><div class="toolbar"><div class="filters"><div class="year-box"><button id="prev-year" title="前一年" aria-label="前一年"></button><select id="year-select" aria-label="選擇年度"></select><button id="next-year" title="後一年" aria-label="後一年"></button></div><div class="search"><span id="search-icon"></span><input id="search" placeholder="搜尋體系、負責人、課程" aria-label="搜尋"></div><select id="owner-filter" aria-label="篩選負責人" style="max-width:165px;padding:9px;border:1px solid var(--line);border-radius:7px;color:var(--ink);background:white"><option value="">全部負責人</option></select></div><div class="view-tools" aria-label="表格顯示控制">
+<button id="focus-toggle" class="view-toggle" type="button" aria-pressed="false" title="放大表格，隱藏上方統計區">放大總覽</button>
+<div class="zoom-group" role="group" aria-label="表格縮放"><button id="grid-minus" type="button" aria-label="縮小表格" title="縮小表格">−</button><span id="zoom-label" class="zoom-label" aria-live="polite">100%</span><button id="grid-plus" type="button" aria-label="放大表格" title="放大表格">+</button></div>
+<button id="grid-fit" type="button" aria-pressed="true" title="自動調整至畫面寬度">適應寬度</button>
+<button id="grid-density" type="button" aria-pressed="false" title="緊密列高可同時比較更多課程體系">緊密排列</button>
+</div><div class="utility"><div class="sync" aria-live="polite"><span id="sync-dot" class="dot"></span><span id="sync-text">正在載入</span></div><button id="refresh" title="立即同步" aria-label="立即同步"></button><button id="history"></button><button id="export"></button><button id="print" title="列印" aria-label="列印"></button></div></div>
 <div class="scroll" id="table-scroll"><table id="calendar"><colgroup><col class="headcol"><col span="12"></colgroup><thead><tr id="month-head"></tr></thead><tbody id="rows"></tbody></table><div id="empty" class="empty"></div></div>
 <div class="foot"><div class="legend"><span class="swatch"></span> 已安排課程 <span>・點擊格子新增課程，輸入時自動同步。</span></div><span><span id="mode-info">本機模式 · 每次變更保留版本</span></span></div></section>
-<div class="site-footer">年度課程安排協作表 v1.3　｜　Firebase 自動協作版・共用密碼進入</div></main>
+<div class="site-footer">年度課程安排協作表 v1.4　｜　全螢幕總覽・Firebase 自動協作</div></main>
 <dialog id="dialog"><form id="modal-form"><div class="modal-header"><h3 id="modal-title"></h3><button type="button" class="close" data-close aria-label="關閉">×</button></div><div class="modal-body" id="modal-body"></div><div class="modal-footer" id="modal-footer"></div></form></dialog><div class="toast" id="toast" hidden role="status"></div>
 <script>
 'use strict';
@@ -191,7 +268,7 @@ async function api(path,body){
 }
 async function refresh({quiet=false}={}){const seq=++reqSeq, y=year, epoch=modeEpoch;if(accessMode==='login'){sync('','尚未解鎖');render('輸入共用密碼即可進入。');return}if(!quiet)sync('','正在同步…');try{const data=await api('/api/state?year='+y);if(y!==year||epoch!==modeEpoch||seq<appliedSeq)return;appliedSeq=seq;records=data.records;loaded=true;const name=data.user.name;$('user-name').textContent=name;$('avatar').textContent=Array.from(name)[0]||'協';sync('good',cloud?'雲端已同步':'已載入本機資料');$('mode-info').textContent=cloud?'Firebase 雲端協作・輸入自動儲存':'本機模式 · 只有本機瀏覽器可見';render()}catch(e){if(y!==year||epoch!==modeEpoch||seq<appliedSeq)return;sync('bad',loaded?'讀取失敗｜保留已載入資料':'尚未載入');if(!loaded)render(e.message);if(!quiet)showToast(e.message,true)}}
 function setYear(y){if(y<2000||y>2100||saving)return;year=y;records=[];loaded=false;$('search').value='';$('owner-filter').value='';$('year-title').textContent=y;$('year-select').value=y;render();refresh();startLive()}
-function render(msg=''){const rows=sortRows(), courses=activeCourses(), filter=$('owner-filter').value, q=$('search').value.trim().toLowerCase();$('year-title').textContent=year;$('row-count').textContent=loaded?rows.length:'—';$('course-count').textContent=loaded?courses.length:'—';$('month-count').textContent=loaded?new Set(courses.map(x=>x.month)).size+' / 12':'—';
+function render(msg=''){const gridScroll=$('table-scroll'),oldTop=gridScroll.scrollTop,oldLeft=gridScroll.scrollLeft;const rows=sortRows(), courses=activeCourses(), filter=$('owner-filter').value, q=$('search').value.trim().toLowerCase();$('year-title').textContent=year;$('row-count').textContent=loaded?rows.length:'—';$('course-count').textContent=loaded?courses.length:'—';$('month-count').textContent=loaded?new Set(courses.map(x=>x.month)).size+' / 12':'—';updateOverviewStats(rows,courses);
 const owners=[...new Set(rows.map(r=>r.owner).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-Hant'));$('owner-filter').innerHTML='<option value="">全部負責人</option>'+owners.map(o=>'<option value="'+esc(o)+'">'+esc(o)+'</option>').join('');if(owners.includes(filter))$('owner-filter').value=filter;
 const vis=rows.filter(r=>(!$('owner-filter').value||r.owner===$('owner-filter').value)&&(!q||[r.title,r.owner,...courses.filter(c=>c.row_id===r.entity_id).flatMap(c=>[c.title,c.note])].join(' ').toLowerCase().includes(q)));
 $('month-head').innerHTML='<th scope="col">課程體系 / 負責人</th>'+Array.from({length:12},(_,i)=>'<th scope="col" class="quarter-'+(Math.floor(i/3)+1)+'"><span class="month-label">'+(i+1)+' 月</span><span class="month-count">'+courses.filter(c=>c.month===i+1).length+' 門</span></th>').join('');
@@ -199,6 +276,7 @@ $('calendar').hidden=!vis.length;$('empty').hidden=!!vis.length;
 if(!vis.length){let title=loaded?(rows.length?'找不到符合的體系':'開始規劃年度課程'):'正在載入年度資料';let desc=loaded?(rows.length?'請調整搜尋或負責人篩選條件。':'先新增一個課程體系，再逐月填入課程。<br>同月份可以安排多門課程；輸入後立即自動同步。'):(msg?esc(msg):'正在讀取資料，請稍候。');if(msg&&!loaded)title=accessMode==='login'?'年度課程安排協作表':'暫時無法載入';
 $('empty').innerHTML='<div class="empty-icon">'+icon('calendar')+'</div><h3>'+title+'</h3><p>'+desc+'</p>'+(loaded&&!rows.length?'<button class="primary" data-act="add-row">'+icon('plus')+'新增第一個課程體系</button>':accessMode==='login'?'<button class="primary" data-act="login">輸入開啟密碼</button>':'');return}
 $('rows').innerHTML=vis.map(r=>{const idx=rows.findIndex(x=>x.entity_id===r.entity_id);return '<tr><td class="rowhead"><div class="row-line"><span class="row-num">'+(idx+1)+'</span><div><div class="row-title">'+esc(r.title)+'</div><div class="row-owner">'+esc(r.owner||'未指定負責人')+'</div></div></div><div class="row-tools"><button class="mini" title="整列上移" aria-label="整列上移" data-act="up" data-id="'+r.entity_id+'" '+(idx===0?'disabled':'')+'>'+icon('up')+'</button><button class="mini" title="整列下移" aria-label="整列下移" data-act="down" data-id="'+r.entity_id+'" '+(idx===rows.length-1?'disabled':'')+'>'+icon('down')+'</button><button class="mini" data-act="edit-row" data-id="'+r.entity_id+'">'+icon('edit')+'編輯</button><button class="mini" title="封存整列" data-act="archive" data-id="'+r.entity_id+'">'+icon('archive')+'</button></div></td>'+Array.from({length:12},(_,i)=>'<td><div class="cards">'+courses.filter(c=>c.row_id===r.entity_id&&c.month===i+1).map(c=>'<button class="course" data-act="edit-course" data-id="'+c.entity_id+'" title="'+esc(c.title+(c.note?'：'+c.note:''))+'">'+esc(c.title)+(c.note?'<small>有備註</small>':'')+'</button>').join('')+'<button class="add-cell" data-act="add-course" data-id="'+r.entity_id+'" data-month="'+(i+1)+'">'+icon('plus')+'新增課程</button></div></td>').join('')+'</tr>'}).join('');
+gridScroll.scrollLeft=oldLeft;gridScroll.scrollTop=oldTop;
 }
 function setDialog(title,body,footer,wide=false){$('modal-title').textContent=title;$('modal-body').innerHTML=body;$('modal-footer').innerHTML=footer;$('dialog').classList.toggle('wide',wide);if(!$('dialog').open)$('dialog').showModal()}
 const cancel='<button type="button" data-close>取消</button>',save='<button type="submit" class="primary">儲存</button>';
@@ -339,18 +417,97 @@ function openSettings(){
  $('relock').onclick=()=>{setLogin();$('dialog').close();switchMode();openSettings()};
 }
 $('share').onclick=openSettings;
-function downloadBackup(snap){const a=document.createElement('a'),data={format:'AnnualTrainingPlannerBackup',version:1,year,snapshot:snap,savedAt:new Date().toISOString()};a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=year+'年度課程計畫_完整歷史備份_v1.3.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function downloadBackup(snap){const a=document.createElement('a'),data={format:'AnnualTrainingPlannerBackup',version:1,year,snapshot:snap,savedAt:new Date().toISOString()};a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=year+'年度課程計畫_完整歷史備份_v1.4.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 function openBackup(){if(saving)return;if(accessMode==='login'){openSettings();return}modal={type:'backup'};setDialog('年度備份與匯入','<p class="hint">備份包含選定年度的所有體系、課程、排序、封存及完整歷史。可在空白年度匯入，以避免覆寫任何既有資料。</p><button type="button" id="backup-download">下載 '+year+' 年度完整備份（JSON）</button>'+(cloud?'<button type="button" id="cp-download">下載本機最後一次雲端檢查點</button>':'')+'<label>選擇 '+year+' 年度的備份<input id="backup-file" type="file" accept=".json,application/json"></label><button type="button" id="backup-import" class="primary">匯入至目前空白年度</button><p class="hint">目前為 '+(cloud?'雲端協作模式（共同年度）':'本機模式')+'；匯入前會再次檢查此年度沒有任何歷史紀錄。</p>','<button type="button" data-close>關閉</button>');
  $('backup-download').onclick=async()=>{try{downloadBackup(await getSnap(year));showToast('完整備份已下載')}catch(e){showToast(e.message,true)}};
  if($('cp-download'))$('cp-download').onclick=async()=>{try{const raw=await cpGet(year);if(!raw)throw Error('此年度尚無本機雲端檢查點。');downloadBackup(await decodeEnvelope(raw,year,sessionKey));showToast('檢查點已下載')}catch(e){showToast(e.message,true)}};
  $('backup-import').onclick=async()=>{if(saving)return;const f=$('backup-file').files[0];if(!f){showToast('請先選擇備份檔',true);return}if(f.size>20*1024*1024){showToast('備份超過 20 MB，為避免瀏覽器負荷已停止。',true);return}saving=true;try{const data=JSON.parse(await f.text());if(data.format!=='AnnualTrainingPlannerBackup'||data.year!==year)throw Error('備份年度或格式不符。請先切換正確年度。');const s=safeSnap(data.snapshot);latestRecords(s);for(const r of allEvents(s)){if(r.year!==year||!r.title||!r.updated_at||!r.entity_id||!/^[-a-f0-9]{20,64}$/i.test(r.entity_id)||!/^[-a-f0-9]{20,64}$/i.test(r.row_id))throw Error('備份包含無效資料。')}const transform=old=>{if(allEvents(old).length)throw Error('此年度已有資料或歷史，為保護既有內容，已停止匯入。');return s};if(cloud)await writeCloud(year,cloud,transform,undefined,true);else await writeLocal(year,transform);$('dialog').close();await refresh({quiet:true});showToast('已匯入完整年度備份')}catch(e){showToast(e.message,true)}finally{saving=false}};
 }
 $('backup').onclick=openBackup;
-$('export').onclick=()=>{if(!loaded){showToast('尚未載入資料',true);return}const courses=activeCourses(),qs=s=>{s=String(s??'');if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};const data=[['課程體系','負責人',...Array.from({length:12},(_,i)=>(i+1)+'月')],...sortRows().map(r=>[r.title,r.owner,...Array.from({length:12},(_,i)=>courses.filter(c=>c.row_id===r.entity_id&&c.month===i+1).map(c=>c.title+(c.note?'（'+c.note+'）':'')).join('\n'))])];const f=new Blob(['\uFEFF'+data.map(row=>row.map(qs).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=year+'年度課程計畫_v1.3.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+$('export').onclick=()=>{if(!loaded){showToast('尚未載入資料',true);return}const courses=activeCourses(),qs=s=>{s=String(s??'');if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};const data=[['課程體系','負責人',...Array.from({length:12},(_,i)=>(i+1)+'月')],...sortRows().map(r=>[r.title,r.owner,...Array.from({length:12},(_,i)=>courses.filter(c=>c.row_id===r.entity_id&&c.month===i+1).map(c=>c.title+(c.note?'（'+c.note+'）':'')).join('\n'))])];const f=new Blob(['\uFEFF'+data.map(row=>row.map(qs).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=year+'年度課程計畫_v1.4.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 $('dialog').addEventListener('close',()=>{if(modal?.timer)clearTimeout(modal.timer);modal=null});
 $('dialog').addEventListener('cancel',e=>{if(modal?.auto){e.preventDefault();requestEditorClose(modal)}else if(saving)e.preventDefault()});
 window.addEventListener('beforeunload',e=>{if(modal?.auto&&(modal.busy||modal.dirty)){e.preventDefault();e.returnValue=''}});
-function startup(){switchMode();openSettings()}
+
+// v1.4 read-only view settings; they never enter the collaboration data store.
+const VIEW_PREF='AnnualTrainingPlanner_v1_4_view';
+let focusView=false,gridFit=true,gridLevel=100,compactView=false,compactChosen=false,appliedScale=1,viewResizeToken=0;
+try{const saved=JSON.parse(localStorage.getItem(VIEW_PREF)||'null');if(saved&&typeof saved==='object'){gridFit=saved.fit!==false;gridLevel=Math.min(160,Math.max(65,Number(saved.zoom)||100));compactView=saved.compact===true;compactChosen=typeof saved.compact==='boolean'}}catch{}
+function persistView(){try{localStorage.setItem(VIEW_PREF,JSON.stringify({fit:gridFit,zoom:gridLevel,compact:compactView}))}catch{}}
+function updateOverviewStats(rows,courses){
+ $('focus-title').textContent=year+' 年度課程計畫｜全畫面總覽';
+ $('focus-summary').textContent=loaded?rows.length+' 個體系・'+courses.length+' 門課程・'+new Set(courses.map(c=>c.month)).size+'/12 個月份已安排':'等待資料載入';
+}
+function fitScale(width){return Math.max(.65,Math.min(1,(Math.max(0,width)-2)/1450))}
+function updateGridView({resetHorizontal=false}={}){
+ const panel=$('planner-panel'),scroll=$('table-scroll'),table=$('calendar');
+ const oldScale=appliedScale||1,oldLeft=scroll.scrollLeft,oldTop=scroll.scrollTop;
+ const w=scroll.clientWidth||panel.clientWidth||window.innerWidth;
+ const factor=gridFit?fitScale(w):Math.min(1.6,Math.max(.65,gridLevel/100));
+ appliedScale=factor;table.style.setProperty('--calendar-scale',String(factor));
+ panel.classList.toggle('grid-compact',compactView);
+ $('zoom-label').textContent=Math.round(factor*100)+'%';
+ $('grid-fit').setAttribute('aria-pressed',String(gridFit));
+ $('grid-density').setAttribute('aria-pressed',String(compactView));
+ $('grid-density').textContent=compactView?'一般列高':'緊密排列';
+ $('grid-minus').disabled=factor<=.65+.001;$('grid-plus').disabled=factor>=1.6-.001;
+ scroll.scrollLeft=resetHorizontal?0:oldLeft*factor/oldScale;
+ scroll.scrollTop=oldTop*factor/oldScale;
+}
+function changeZoom(delta){
+ const next=Math.min(160,Math.max(65,Math.round(appliedScale*100/5)*5+delta));
+ gridFit=false;gridLevel=next;persistView();updateGridView()
+}
+function setFocusView(on){
+ if(focusView===on)return;
+ focusView=on;
+ // Default to compact only on entering overview until the user has selected a density.
+ if(on&&!compactChosen)compactView=true;
+ if(!on&&!compactChosen)compactView=false;
+ document.body.classList.toggle('table-focus',on);
+ $('focus-toggle').setAttribute('aria-pressed',String(on));
+ $('focus-toggle').innerHTML=icon(on?'minimize':'maximize')+(on?'返回一般畫面':'放大總覽');
+ if(!on&&document.fullscreenElement&&document.exitFullscreen){document.exitFullscreen().catch(()=>{})}
+ updateGridView({resetHorizontal:gridFit});
+ requestAnimationFrame(()=>updateGridView({resetHorizontal:gridFit}));
+}
+function updateNativeFullscreenButton(){
+ const btn=$('native-fullscreen'),active=!!document.fullscreenElement;
+ btn.innerHTML=icon(active?'minimize':'maximize')+(active?'退出全螢幕':'全螢幕');
+ btn.setAttribute('aria-label',active?'退出瀏覽器全螢幕':'進入瀏覽器全螢幕')
+}
+async function toggleNativeFullscreen(){
+ if(document.fullscreenElement){try{await document.exitFullscreen()}catch{}return}
+ setFocusView(true);
+ if(!document.documentElement.requestFullscreen){showToast('此瀏覽器不支援全螢幕，仍可使用放大總覽或按 F11。');return}
+ try{await document.documentElement.requestFullscreen()}catch{showToast('未取得瀏覽器全螢幕權限，已保留放大總覽。')}
+}
+function initOverview(){
+ icons.maximize='<path d="M8 3H3v5m13-5h5v5M3 16v5h5m13-5v5h-5"/>';
+ icons.minimize='<path d="M3 8h5V3m13 5h-5V3M8 21v-5H3m13 5v-5h5"/>';
+ $('focus-icon').innerHTML=icon('calendar');
+ $('focus-toggle').innerHTML=icon('maximize')+'放大總覽';
+ $('focus-add').innerHTML=icon('plus')+'新增體系';
+ $('focus-backup').innerHTML=icon('download')+'備份';
+ $('focus-settings').innerHTML=icon('users')+'協作設定';
+ $('focus-toggle').onclick=()=>setFocusView(!focusView);
+ $('focus-exit').onclick=()=>setFocusView(false);
+ $('focus-add').onclick=()=>$('add-row').click();
+ $('focus-backup').onclick=()=>$('backup').click();
+ $('focus-settings').onclick=()=>$('share').click();
+ $('native-fullscreen').onclick=toggleNativeFullscreen;
+ $('grid-minus').onclick=()=>changeZoom(-10);
+ $('grid-plus').onclick=()=>changeZoom(10);
+ $('grid-fit').onclick=()=>{gridFit=true;persistView();updateGridView({resetHorizontal:true})};
+ $('grid-density').onclick=()=>{compactView=!compactView;compactChosen=true;persistView();updateGridView()};
+ document.addEventListener('fullscreenchange',()=>{updateNativeFullscreenButton();updateGridView()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&focusView&&!$('dialog').open&&!document.fullscreenElement){setFocusView(false);e.preventDefault()}});
+ const resize=()=>{cancelAnimationFrame(viewResizeToken);viewResizeToken=requestAnimationFrame(()=>updateGridView())};
+ if(typeof ResizeObserver==='function')new ResizeObserver(resize).observe($('table-scroll'));else window.addEventListener('resize',resize);
+ updateNativeFullscreenButton();updateGridView();
+}
+
+function startup(){initOverview();switchMode();openSettings()}
 startup();setInterval(()=>{if(!document.hidden&&!saving&&accessMode!=='login')refresh({quiet:true})},2500);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!saving&&accessMode!=='login')refresh({quiet:true})});
 </script>
 </body>
