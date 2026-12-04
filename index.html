@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="年度課程安排協作表，共同規劃每月的培訓課程。">
+<title>年度課程安排協作表 v1.3</title>
+<meta name="referrer" content="no-referrer">
+<style>
+:root{--bg:#f3f6fa;--surface:#fff;--ink:#202e40;--muted:#64748b;--line:#dce3ec;--blue:#235fb3;--navy:#19365a;--light:#e8f0fb;--green:#13805a;--danger:#ae3939;--shadow:0 10px 30px #263b5510;font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);font-size:15px}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);min-width:320px}button,input,select,textarea{font:inherit}button{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);background:#fff;border-radius:7px;padding:9px 12px;color:var(--ink);font-weight:650;white-space:nowrap}button:hover{background:#eef4fb;border-color:#96b2d9}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #aac9fc;outline-offset:2px}button:disabled{opacity:.4;cursor:not-allowed}button.primary{border-color:var(--blue);background:var(--blue);color:white}button.primary:hover{background:#194d96}button.danger{color:var(--danger)}.icon{width:18px;height:18px;display:inline-block;vertical-align:middle;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;flex-shrink:0}.topbar{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;gap:16px}.brand{display:flex;align-items:center;gap:13px}.logo{width:42px;height:42px;display:grid;place-items:center;background:var(--navy);color:white;border-radius:10px}.logo .icon{width:24px;height:24px}.brand h1{font-size:1.15rem;margin:0;letter-spacing:.015em;font-weight:800}.brand p{font-size:13px;margin:4px 0 0;color:var(--muted)}.user{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px}.avatar{height:36px;width:36px;display:grid;place-items:center;background:var(--light);color:var(--blue);border-radius:50%;font-weight:750}.main{max-width:1920px;margin:auto;padding:27px 30px 24px}.intro{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}.eyebrow{font-size:13px;letter-spacing:.11em;font-weight:800;color:var(--blue);margin-bottom:7px}.intro h2{font-size:30px;letter-spacing:-.025em;margin:0 0 6px}.intro p{margin:0;color:var(--muted);line-height:1.65}.actions{display:flex;flex-wrap:wrap;justify-content:end;gap:8px}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:20px}.stat{background:white;border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 3px 12px #18375404}.stat small{color:var(--muted);font-size:14px}.stat strong{display:block;font-size:28px;line-height:1.15;margin-top:5px;font-weight:780;color:var(--navy);font-variant-numeric:tabular-nums}.stat-icon{width:42px;height:42px;border-radius:10px;background:#ebf2fd;display:grid;place-items:center;color:var(--blue)}.stat-icon .icon{width:22px;height:22px}.panel{border:1px solid var(--line);border-radius:12px;background:white;box-shadow:var(--shadow);overflow:hidden}.toolbar{padding:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);flex-wrap:wrap}.filters,.utility{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.year-box{display:flex;align-items:center;background:#f5f7fb;border:1px solid var(--line);border-radius:7px;overflow:hidden}.year-box button{border:none;background:transparent;padding:9px}.year-box select{appearance:none;background:transparent;border:none;text-align:center;font-weight:750;padding:8px 6px;color:var(--navy);cursor:pointer}.search{display:flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:7px;color:var(--muted);background:#fff;padding:0 10px}.search input{border:none;outline:none!important;height:39px;width:180px;color:var(--ink);min-width:0}.sync{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--muted);padding:4px 6px}.dot{width:8px;height:8px;border-radius:50%;background:#94a3b8;flex-shrink:0}.dot.good{background:#159461}.dot.bad{background:#cf6543}.scroll{overflow:auto;max-height:calc(100dvh - 315px);min-height:280px;scrollbar-color:#b3c3d9 #eef2f7;overscroll-behavior:contain}table{border-collapse:separate;border-spacing:0;table-layout:fixed;width:100%;min-width:1450px}.headcol{width:250px}thead th{position:sticky;top:0;z-index:3;background:#f2f6fc;color:var(--navy);text-align:center;padding:13px 5px 10px;border-bottom:1px solid var(--line);border-right:1px solid #e0e8f3;white-space:nowrap;font-size:14px}.month-label{font-weight:800;font-size:15px}.month-count{color:var(--muted);font-size:12px;display:block;margin-top:3px;font-weight:500}.quarter-2,.quarter-4{background:#edf3fb}thead th:first-child{z-index:5;text-align:left;padding-left:17px;left:0;background:#e8eff9}tbody td{vertical-align:top;border-right:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:7px;min-height:88px}tbody tr:nth-child(even) td:not(:first-child){background:#fafcfe}.rowhead{position:sticky;left:0;z-index:2;box-shadow:3px 0 7px #172e5010;background:#fff;padding:12px 11px!important;border-right:1px solid #ccd9e9!important}tbody tr:nth-child(even) .rowhead{background:#f7f9fc}.row-line{display:flex;align-items:flex-start;gap:9px}.row-num{font-size:12px;color:#7d8fa9;background:#edf2f8;border-radius:5px;display:flex;align-items:center;justify-content:center;min-width:24px;height:24px;padding:0 4px;font-weight:750}.row-title{font-size:15px;font-weight:780;line-height:1.5;overflow-wrap:anywhere}.row-owner{font-size:13px;color:var(--muted);line-height:1.5;margin-top:3px;overflow-wrap:anywhere}.row-tools{display:flex;gap:4px;margin-top:10px;padding-left:32px;flex-wrap:wrap}.mini{padding:4px 6px;gap:3px;height:29px;font-size:12px;color:#546780;border-color:#e0e6ef}.mini .icon{width:14px;height:14px}.cards{display:flex;flex-direction:column;gap:5px;min-height:64px}.course{white-space:normal;text-align:left;display:block;width:100%;padding:8px 8px 8px 9px;border:1px solid #cddff7;border-left:3px solid #2f70c5;border-radius:6px;background:#edf5ff;color:#204b87;font-size:14px;font-weight:650;line-height:1.4;overflow-wrap:anywhere}.course:hover{background:#e0eeff}.course small{display:block;font-size:11px;margin-top:3px;font-weight:500;color:#6680a2}.add-cell{border:1px dashed #d1ddec;background:transparent;color:#8094af;font-size:12px;font-weight:600;width:100%;min-height:32px;padding:5px;white-space:normal}.add-cell:hover{border-color:#78a5de;background:#edf5ff;color:var(--blue)}.add-cell .icon{width:14px;height:14px}.empty{padding:50px 20px;min-height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center}.empty-icon{display:grid;place-items:center;width:64px;height:64px;background:#ebf2fc;border-radius:16px;color:#6188bd}.empty-icon .icon{width:33px;height:33px}.empty h3{margin:3px 0 0;font-size:20px}.empty p{margin:0;color:var(--muted);line-height:1.7}.empty button{margin-top:7px}.foot{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;font-size:13px;color:var(--muted);background:#fbfcfe;flex-wrap:wrap}.legend{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.swatch{width:11px;height:11px;background:#e2edff;border:1px solid #9abce9;border-radius:3px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:20;background:#223954;color:#fff;border-radius:9px;padding:13px 19px;box-shadow:0 12px 32px #102b4540;max-width:calc(100vw - 28px);font-size:14px;line-height:1.55}.toast[hidden]{display:none}.toast.error{background:#9c3737}dialog{border:1px solid var(--line);border-radius:14px;padding:0;width:min(520px,calc(100% - 28px));box-shadow:0 24px 80px #0e243d44;color:var(--ink);max-height:90vh}dialog::backdrop{background:#10263c66}dialog.wide{width:min(900px,calc(100% - 28px))}.modal-header{display:flex;align-items:center;justify-content:space-between;padding:20px 22px;border-bottom:1px solid var(--line);gap:12px}.modal-header h3{margin:0;font-size:19px}.close{font-size:23px;padding:3px 10px;font-weight:400;border:none;color:var(--muted)}.modal-body{padding:20px 22px;display:flex;flex-direction:column;gap:15px}.modal-body label{font-size:14px;font-weight:700;display:flex;flex-direction:column;gap:7px}.modal-body input,.modal-body textarea,.modal-body select{width:100%;border:1px solid #cbd6e4;border-radius:7px;padding:10px 12px;background:white;color:var(--ink)}textarea{min-height:80px;resize:vertical}.hint{font-size:13px;color:var(--muted);line-height:1.65;margin:0}.modal-footer{padding:14px 22px;background:#f8fafc;border-top:1px solid var(--line);display:flex;gap:8px;align-items:center;justify-content:flex-end;flex-wrap:wrap}.spacer{flex:1}.history-list{max-height:55vh;overflow:auto;display:flex;flex-direction:column;gap:8px}.history-entry{display:flex;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:8px;line-height:1.45}.history-entry strong{display:block;overflow-wrap:anywhere}.history-entry small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.pill{font-size:12px;border-radius:6px;padding:4px 7px;background:#e8effa;color:#45638e;font-weight:700;white-space:nowrap}.pill.archive{background:#fff0e9;color:#a84c30}.error-text{background:#fceeee;color:#a13a3a;line-height:1.5;padding:10px;border-radius:6px;font-size:14px}.site-footer{text-align:center;color:#8190a4;font-size:12px;margin-top:18px}.only-print{display:none}@media(max-width:780px){.topbar{padding:12px 15px;height:auto}.brand h1{font-size:16px}.brand p{font-size:12px}.user-name{display:none}.main{padding:20px 12px}.intro{align-items:start;flex-direction:column}.intro h2{font-size:25px}.actions{justify-content:start}.stats{gap:7px}.stat{padding:11px;align-items:start}.stat strong{font-size:23px}.stat small{font-size:12px}.stat-icon{display:none}.toolbar{padding:12px}.search input{width:136px}.utility{width:100%;justify-content:space-between}.scroll{max-height:65dvh}.headcol{width:205px}table{min-width:1410px}.row-tools{padding-left:0}.row-num{min-width:22px}.modal-body,.modal-header,.modal-footer{padding:16px}.history-entry{align-items:flex-start;flex-wrap:wrap}.foot{font-size:12px}}@media print{body{background:white}.topbar,.actions,.stats,.toolbar,.foot,.site-footer,.row-tools,.add-cell,.toast{display:none!important}.main{padding:0;max-width:none}.intro{margin-bottom:10px}.panel{box-shadow:none;border:none}.scroll{overflow:visible;max-height:none;min-height:0}table{min-width:0;width:100%;font-size:10px;table-layout:fixed}.headcol{width:14%}.rowhead,thead th{position:static;box-shadow:none}.course{font-size:9px;padding:3px;background:white!important;color:black;border:1px solid #bbb}.row-title,.month-label{font-size:10px}.row-owner,.month-count{font-size:8px}tbody td{padding:3px}.rowhead{padding:5px!important}.row-num{display:none}.cards{min-height:30px}.intro p{display:none}@page{size:A3 landscape;margin:10mm}}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="brand"><div class="logo" id="logo"></div><div><h1>年度課程安排協作表</h1><p>培訓規劃工作區</p></div></div><div class="user"><div class="avatar" id="avatar">協</div><span id="user-name" class="user-name">協作者</span></div></header>
+<main class="main"><div class="intro"><div><div class="eyebrow">ANNUAL TRAINING PLAN</div><h2><span id="year-title">2027</span> 年度課程計畫</h2><p>依課程體系與月份共同安排課程，讓年度培訓規劃一目了然。</p></div><div class="actions"><button id="backup">資料備份</button><button id="share"></button><button id="add-row" class="primary"></button></div></div>
+<div class="stats"><div class="stat"><div><small>課程體系</small><strong id="row-count">—</strong></div><span class="stat-icon" id="stat-row"></span></div><div class="stat"><div><small>年度課程總數</small><strong id="course-count">—</strong></div><span class="stat-icon" id="stat-course"></span></div><div class="stat"><div><small>已安排月份</small><strong id="month-count">—</strong></div><span class="stat-icon" id="stat-month"></span></div></div>
+<section class="panel"><div class="toolbar"><div class="filters"><div class="year-box"><button id="prev-year" title="前一年" aria-label="前一年"></button><select id="year-select" aria-label="選擇年度"></select><button id="next-year" title="後一年" aria-label="後一年"></button></div><div class="search"><span id="search-icon"></span><input id="search" placeholder="搜尋體系、負責人、課程" aria-label="搜尋"></div><select id="owner-filter" aria-label="篩選負責人" style="max-width:165px;padding:9px;border:1px solid var(--line);border-radius:7px;color:var(--ink);background:white"><option value="">全部負責人</option></select></div><div class="utility"><div class="sync" aria-live="polite"><span id="sync-dot" class="dot"></span><span id="sync-text">正在載入</span></div><button id="refresh" title="立即同步" aria-label="立即同步"></button><button id="history"></button><button id="export"></button><button id="print" title="列印" aria-label="列印"></button></div></div>
+<div class="scroll" id="table-scroll"><table id="calendar"><colgroup><col class="headcol"><col span="12"></colgroup><thead><tr id="month-head"></tr></thead><tbody id="rows"></tbody></table><div id="empty" class="empty"></div></div>
+<div class="foot"><div class="legend"><span class="swatch"></span> 已安排課程 <span>・點擊格子新增課程，輸入時自動同步。</span></div><span><span id="mode-info">本機模式 · 每次變更保留版本</span></span></div></section>
+<div class="site-footer">年度課程安排協作表 v1.3　｜　Firebase 自動協作版・共用密碼進入</div></main>
+<dialog id="dialog"><form id="modal-form"><div class="modal-header"><h3 id="modal-title"></h3><button type="button" class="close" data-close aria-label="關閉">×</button></div><div class="modal-body" id="modal-body"></div><div class="modal-footer" id="modal-footer"></div></form></dialog><div class="toast" id="toast" hidden role="status"></div>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+const icons={calendar:'<rect x="3" y="5" width="18" height="16" rx="2"/><path d="M8 3v4M16 3v4M3 10h18M7 14h2M12 14h2M17 14h1M7 18h2M12 18h2"/>',plus:'<path d="M12 5v14M5 12h14"/>',up:'<path d="m6 14 6-6 6 6"/>',down:'<path d="m6 10 6 6 6-6"/>',left:'<path d="m15 6-6 6 6 6"/>',right:'<path d="m9 6 6 6-6 6"/>',edit:'<path d="m15 5 4 4M4 20l4-.8L21 6 17 2 4 15z"/>',archive:'<rect x="3" y="4" width="18" height="4" rx="1"/><path d="M5 8v12h14V8M9 12h6"/>',users:'<circle cx="9" cy="7" r="3"/><path d="M3 20v-2a6 6 0 0 1 12 0v2M16 4a3 3 0 0 1 0 6M17 13c3 0 4 2 4 5v2"/>',list:'<rect x="3" y="4" width="18" height="16" rx="2"/><path d="M8 4v16M3 9h18M3 15h18"/>',book:'<path d="M4 4h7a3 3 0 0 1 3 3v14a3 3 0 0 0-3-3H4zM14 7a3 3 0 0 1 3-3h3v14h-3a3 3 0 0 0-3 3"/>',search:'<circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/>',refresh:'<path d="M20 11a8 8 0 0 0-14-5L3 9m0-5v5h5M4 13a8 8 0 0 0 14 5l3-3m0 5v-5h-5"/>',history:'<path d="M3 12a9 9 0 1 1 3 7M3 5v7h7M12 7v5l4 2"/>',download:'<path d="M12 3v12m-5-5 5 5 5-5M4 15v6h16v-6"/>',print:'<path d="M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6z"/>',share:'<path d="M12 15V3m-4 4 4-4 4 4M5 11H3v10h18V11h-2"/>'};
+const icon=n=>'<svg class="icon" viewBox="0 0 24 24" aria-hidden="true">'+icons[n]+'</svg>';
+const labels={'share':['users','協作設定'],'backup':['download','備份／匯入'],'add-row':['plus','新增課程體系'],'prev-year':['left',''],'next-year':['right',''],'refresh':['refresh',''],'history':['history','紀錄與還原'],'export':['download','CSV'],'print':['print','']};
+for(const [id,[i,l]] of Object.entries(labels))$(id).innerHTML=icon(i)+l;
+for(const [id,i] of Object.entries({'logo':'calendar','stat-row':'list','stat-course':'book','stat-month':'calendar','search-icon':'search'}))$(id).innerHTML=icon(i);
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const localNow=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Taipei'}));
+let year=localNow.getFullYear()+(localNow.getMonth()===11?1:0), records=[], loaded=false, reqSeq=0, appliedSeq=0, saving=false, modal=null, toastTimer, historyBusy=false;
+const sortRows=()=>records.filter(r=>r.kind==='row'&&!r.archived).sort((a,b)=>a.sort_key-b.sort_key||a.entity_id.localeCompare(b.entity_id));
+const activeCourses=()=>{const ids=new Set(sortRows().map(r=>r.entity_id));return records.filter(r=>r.kind==='course'&&!r.archived&&ids.has(r.row_id)).sort((a,b)=>a.sort_key-b.sort_key||a.entity_id.localeCompare(b.entity_id));};
+const getRec=id=>records.find(r=>r.entity_id===id);
+function sync(mode,msg){$('sync-dot').className='dot '+(mode==='good'?'good':mode==='bad'?'bad':'');$('sync-text').textContent=msg}
+function showToast(msg,error=false){clearTimeout(toastTimer);$('toast').textContent=msg;$('toast').classList.toggle('error',error);$('toast').hidden=false;toastTimer=setTimeout(()=>$('toast').hidden=true,4000)}
+// Single-file collaborative planner: a shared front-end gate, NOT Firebase authorization.
+const DB_NAME='AnnualTrainingPlanner_v1_1', CHECKPOINT_DB='AnnualTrainingPlanner_v1_3_checkpoints';
+const PROJECT_CONFIG=Object.freeze({"url":"https://training-76bd2-default-rtdb.asia-southeast1.firebasedatabase.app","node":"annualCoursePlanner_v1_3"});
+const GATE_HASH='256e464b6e3e1038771113c9ec802ca9400f5842636b9824eb266a2e15543051', PBKDF2_ITERATIONS=250000;
+let cloud=null, dbPromise=null, cpPromise=null, modeEpoch=0, accessMode='login', sessionKey=null;
+let editorID, editorName;
+try{editorID=localStorage.getItem('AnnualTrainingPlanner_v1_3_device');editorName=localStorage.getItem('AnnualTrainingPlanner_v1_3_name')}catch{}
+function setLogin(){cloud=null;sessionKey=null;accessMode='login';modeEpoch++}
+function setLocal(){if(!sessionKey)throw Error('請先輸入開啟密碼');cloud=null;accessMode='local';modeEpoch++}
+function setCloud(){if(!sessionKey)throw Error('請先輸入開啟密碼');cloud={...PROJECT_CONFIG,key:sessionKey};accessMode='cloud';modeEpoch++}
+const newID=()=>{if(crypto.randomUUID)return crypto.randomUUID();return Array.from(crypto.getRandomValues(new Uint8Array(16)),x=>x.toString(16).padStart(2,'0')).join('')};
+if(!editorID){editorID=newID();try{localStorage.setItem('AnnualTrainingPlanner_v1_3_device',editorID)}catch{}}
+if(!editorName)editorName='協作者 '+editorID.slice(0,4).toUpperCase();
+const blank=()=>({schema:1,events:{}});
+function safeSnap(raw){
+ if(raw==null)return blank();
+ if(raw.schema!==1||typeof raw!=='object'||(raw.events!=null&&(Array.isArray(raw.events)||typeof raw.events!=='object')))throw Error('資料格式不相容，未變更現有資料。');
+ const events=raw.events||{};for(const k of Object.keys(events)){if(!/^[a-f0-9-]{20,64}_[12]$/i.test(k))throw Error('資料版本編號不正確。')}return {schema:1,events};
+}
+function allEvents(snap){return Object.values(snap.events||{})}
+function latestRecords(snap){const m=new Map(),idOk=x=>typeof x==='string'&&/^[a-f0-9-]{20,64}$/i.test(x);for(const r of allEvents(snap)){if(!r||!['row','course'].includes(r.kind)||!idOk(r.entity_id)||!idOk(r.row_id)||!Number.isInteger(r.revision)||r.revision<1||!checkYear(r.year)||!Number.isFinite(r.sort_key)||!Number.isInteger(r.month)||(r.kind==='row'?(r.month!==0||r.row_id!==r.entity_id):(r.month<1||r.month>12))||typeof r.title!=='string'||!r.title||typeof r.updated_at!=='string'||typeof r.actor_name!=='string'||![0,1].includes(r.archived))throw Error('資料紀錄格式不正確，未變更資料。');if(!m.has(r.entity_id)||m.get(r.entity_id).revision<r.revision)m.set(r.entity_id,r)}return [...m.values()]}
+const historyRecords=s=>{latestRecords(s);return allEvents(s).sort((a,b)=>b.updated_at.localeCompare(a.updated_at)||b.revision-a.revision)};
+const statusError=(msg,status=409)=>Object.assign(Error(msg),{status});
+const trim=(x,m)=>typeof x==='string'?x.trim().slice(0,m):'';
+const checkYear=y=>Number.isInteger(y)&&y>=2000&&y<=2100;
+function planChange(snap,b,user,requestId,now=new Date().toISOString()){
+ const y=Number(b.year);if(!checkYear(y))throw statusError('年度不正確',400);
+ const prior=snap.events[requestId+'_1'];if(prior)return snap;
+ const records=latestRecords(snap),get=id=>records.find(r=>r.entity_id===id),rowOK=id=>{const r=get(id);return r&&r.kind==='row'&&!r.archived&&r.year===y};
+ const base={actor_id:user.id,actor_name:user.name,action:b.op,updated_at:now,change_id:requestId};
+ const old=get(b.id);
+ const verify=r=>{if(!r||r.year!==y||r.revision!==Number(b.revision))throw statusError('其他人已修改這個項目，請關閉編輯視窗，重新開啟再試。原本資料未被覆蓋。')};
+ let next=[];
+ if(b.op==='create'){
+  const title=trim(b.title,200),kind=b.kind;if(!title||!['row','course'].includes(kind))throw statusError('請輸入名稱',400);
+  const isRow=kind==='row',id=requestId,month=isRow?0:Number(b.month);
+  if(!isRow&&(!rowOK(b.row_id)||!Number.isInteger(month)||month<1||month>12))throw statusError('體系不存在、已封存或月份不正確。');
+  next=[{...base,entity_id:id,revision:1,kind,year:y,row_id:isRow?id:b.row_id,month,title,owner:isRow?trim(b.owner,100):'',note:isRow?'':trim(b.note,500),archived:0,sort_key:isRow?Math.max(0,...records.filter(r=>r.kind==='row').map(r=>r.sort_key))+1024:Date.parse(now)}];
+ }else if(b.op==='move'){
+  verify(old);const other=get(b.other_id);
+  if(!other||other.year!==y||old.kind!=='row'||other.kind!=='row'||old.archived||other.archived||old.entity_id===other.entity_id||other.revision!==Number(b.other_revision))throw statusError('課程體系順序已由其他人修改。請重新整理後再試。');
+  next=[{...old,...base,revision:old.revision+1,sort_key:other.sort_key},{...other,...base,revision:other.revision+1,sort_key:old.sort_key}];
+ }else if(b.op==='edit'||b.op==='archive'||b.op==='restore'){
+  verify(old);let p={...old,...base,revision:old.revision+1};
+  if(b.op==='edit'){
+   if(old.archived||!trim(b.title,200))throw statusError('請輸入名稱；封存項目須先還原',400);
+   p.title=trim(b.title,200);
+   if(old.kind==='row')p.owner=trim(b.owner,100);
+   else{p.note=trim(b.note,500);p.month=Number(b.month??old.month);if(!Number.isInteger(p.month)||p.month<1||p.month>12)throw statusError('月份不正確',400)}
+  }else if(b.op==='archive'){if(old.archived)throw statusError('已封存',400);p.archived=1}
+  else{
+   const t=allEvents(snap).find(r=>r.entity_id===old.entity_id&&r.revision===Number(b.target_revision));
+   if(!t||t.archived)throw statusError('沒有有效歷史版本',400);
+   p={...t,...base,revision:old.revision+1,sort_key:old.sort_key,archived:0};
+  }
+  if(p.kind==='course'&&!p.archived&&!rowOK(p.row_id))throw statusError('請先還原課程體系。');
+  next=[p];
+ }else throw statusError('不支援的操作',400);
+ const events={...snap.events};next.forEach((r,i)=>events[requestId+'_'+(i+1)]=r);
+ return {schema:1,events};
+}
+function assertAppendOnly(before,after){
+ const v=safeSnap(after);latestRecords(v);
+ for(const [k,r] of Object.entries(before.events||{})){
+  if(!Object.prototype.hasOwnProperty.call(v.events,k)||JSON.stringify(v.events[k])!==JSON.stringify(r))
+   throw Error('版本完整性校驗失敗：偵測到舊紀錄遭移除或覆寫，已停止儲存。');
+ }
+ return v;
+}
+// IndexedDB readwrite transactions serialize competing local windows and retain all history.
+function db(){if(!dbPromise)dbPromise=new Promise((resolve,reject)=>{try{const op=indexedDB.open(DB_NAME,1);op.onupgradeneeded=()=>op.result.createObjectStore('years');op.onsuccess=()=>resolve(op.result);op.onerror=()=>reject(Error('瀏覽器拒絕本機資料庫。請使用 Chrome 或 Edge，並允許網站儲存。'));op.onblocked=()=>reject(Error('請關閉其他舊版排程視窗再重試。'))}catch{reject(Error('瀏覽器不允許本機資料庫。資料未儲存。'))}});return dbPromise}
+async function readLocal(y){const d=await db();return new Promise((resolve,reject)=>{const tx=d.transaction('years','readonly'),r=tx.objectStore('years').get(y);r.onsuccess=()=>{try{resolve(safeSnap(r.result))}catch(e){reject(e)}};r.onerror=()=>reject(Error('本機資料讀取失敗'))})}
+async function writeLocal(y,transform){const d=await db();return new Promise((resolve,reject)=>{const tx=d.transaction('years','readwrite'),s=tx.objectStore('years');let result,err;const r=s.get(y);r.onsuccess=()=>{try{const previous=safeSnap(r.result);result=assertAppendOnly(previous,transform(previous));s.put(result,y)}catch(e){err=e;tx.abort()}};tx.oncomplete=()=>resolve(result);tx.onabort=()=>reject(err||Error('本機儲存未完成，原有資料未變更。'));tx.onerror=()=>{}})}
+const currentUser=()=>({id:editorID,name:editorName});
+const encText=new TextEncoder(),decText=new TextDecoder();
+const hex=bytes=>Array.from(bytes,x=>x.toString(16).padStart(2,'0')).join('');
+const b64=bytes=>{let str='';for(let i=0;i<bytes.length;i+=8192)str+=String.fromCharCode(...bytes.subarray(i,i+8192));return btoa(str)};
+const unb64=s=>Uint8Array.from(atob(s),x=>x.charCodeAt(0));
+async function unlock(password){
+ if(!crypto.subtle)throw Error('請使用 HTTPS 網址或支援 Web Crypto 的 Chrome / Edge。');
+ const hash=hex(new Uint8Array(await crypto.subtle.digest('SHA-256',encText.encode('AnnualCoursePlanner-v1.3-gate|'+password))));
+ if(hash!==GATE_HASH)throw Error('密碼錯誤，請重新輸入。');
+ const salt=encText.encode('Training-76bd2|annualCoursePlanner_v1_3|PBKDF2');
+ const material=await crypto.subtle.importKey('raw',encText.encode(password),'PBKDF2',false,['deriveKey']);
+ sessionKey=await crypto.subtle.deriveKey({name:'PBKDF2',salt,iterations:PBKDF2_ITERATIONS,hash:'SHA-256'},material,{name:'AES-GCM',length:256},false,['encrypt','decrypt']);
+ setCloud();
+}
+function remoteURL(y){if(!checkYear(y))throw Error('年度不正確');return PROJECT_CONFIG.url+'/'+PROJECT_CONFIG.node+'/years/'+y+'.json'}
+function aad(y){return encText.encode('AnnualTrainingPlannerEncrypted:v1|'+PROJECT_CONFIG.node+'|'+y)}
+async function envelope(snap,y,key){
+ const verified=safeSnap(snap);latestRecords(verified);if(allEvents(verified).some(x=>x.year!==y))throw Error('備份年度不一致，已停止寫入。');
+ const iv=crypto.getRandomValues(new Uint8Array(12)),cipher=new Uint8Array(await crypto.subtle.encrypt({name:'AES-GCM',iv,additionalData:aad(y)},key,encText.encode(JSON.stringify(verified))));
+ return {format:'AnnualTrainingPlannerEncrypted',version:1,iv:b64(iv),cipher:b64(cipher),eventCount:allEvents(verified).length,savedAt:new Date().toISOString()};
+}
+async function decodeEnvelope(raw,y,key){
+ if(raw===null)return blank();
+ if(!raw||raw.format!=='AnnualTrainingPlannerEncrypted'||raw.version!==1||typeof raw.iv!=='string'||typeof raw.cipher!=='string'||!Number.isInteger(raw.eventCount))throw Error('雲端資料格式異常；為保護原資料，已停止寫入。');
+ try{
+  const iv=unb64(raw.iv);if(iv.length!==12)throw Error('IV');
+  const bytes=await crypto.subtle.decrypt({name:'AES-GCM',iv,additionalData:aad(y)},key,unb64(raw.cipher));
+  const snap=safeSnap(JSON.parse(decText.decode(bytes)));latestRecords(snap);
+  if(allEvents(snap).length!==raw.eventCount||allEvents(snap).some(e=>e.year!==y))throw Error('資料校驗');
+  return snap;
+ }catch{throw Error('雲端資料解密或完整性校驗失敗，原資料未變更。可在備份功能下載本機最後檢查點。')}
+}
+// Independent encrypted checkpoints; never overwrite an older app's local database.
+function cpDB(){if(!cpPromise)cpPromise=new Promise((resolve,reject)=>{try{const r=indexedDB.open(CHECKPOINT_DB,1);r.onupgradeneeded=()=>r.result.createObjectStore('years');r.onsuccess=()=>resolve(r.result);r.onerror=()=>reject(Error('本機檢查點無法建立，為保護資料停止雲端寫入。'));r.onblocked=()=>reject(Error('檢查點資料庫被其他視窗鎖定。'))}catch{reject(Error('瀏覽器不允許本機檢查點。'))}});return cpPromise}
+async function cpGet(y){const d=await cpDB();return new Promise((resolve,reject)=>{const r=d.transaction('years','readonly').objectStore('years').get(y);r.onsuccess=()=>resolve(r.result||null);r.onerror=()=>reject(Error('無法讀取本機檢查點。'))})}
+async function cpPut(y,raw){
+ if(!raw)return;
+ const d=await cpDB();return new Promise((resolve,reject)=>{const tx=d.transaction('years','readwrite'),store=tx.objectStore('years'),r=store.get(y);r.onsuccess=()=>{const prev=r.result;if(!prev||prev.eventCount<=raw.eventCount)store.put(raw,y)};tx.oncomplete=()=>resolve();tx.onabort=()=>reject(Error('本機檢查點未寫入完成，已停止操作。'));tx.onerror=()=>{}})
+}
+async function readCloud(y,c=cloud,etag=false,allowBlankRecovery=false){
+ if(!c?.key)throw Error('請先解鎖系統。');
+ const response=await fetch(remoteURL(y),{headers:etag?{'X-Firebase-ETag':'true'}:{},cache:'no-store',referrerPolicy:'no-referrer'});
+ if(!response.ok)throw Error('Firebase 無法存取（'+response.status+'）。請確認網路及此獨立課程節點是否允許讀取；未改為本機模式。');
+ const raw=await response.json(),snap=await decodeEnvelope(raw,y,c.key);
+ const prev=await cpGet(y);
+ if(prev){
+  const last=await decodeEnvelope(prev,y,c.key);
+  if(!(allowBlankRecovery&&raw===null))try{assertAppendOnly(last,snap)}catch{throw Error('雲端歷史比本機檢查點少或遭修改；已停止寫入以保護資料。請先下載本機完整備份。')}
+ }
+ // A valid, newer encrypted snapshot becomes the durable checkpoint.
+ if(raw)await cpPut(y,raw);
+ return {snap,etag:response.headers.get('ETag'),raw,previous:prev};
+}
+async function writeCloud(y,c,transform,requestID,allowBlankRecovery=false){
+ for(let i=0;i<7;i++){
+  const {snap,etag,raw,previous}=await readCloud(y,c,true,allowBlankRecovery);
+  if(requestID&&snap.events[requestID+'_1'])return snap;
+  if(!etag)throw Error('Firebase 未回傳版本校驗資訊，未儲存任何資料。');
+  if(allowBlankRecovery&&raw!==null)throw Error('該年度已有雲端資料，已停止復原，避免覆寫。');
+  const next=assertAppendOnly(snap,transform(snap));
+  if(previous&&allowBlankRecovery){const last=await decodeEnvelope(previous,y,c.key);assertAppendOnly(last,next)}
+  const sealed=await envelope(next,y,c.key);
+  // The previous immutable event log has already been checkpointed by readCloud.
+  const response=await fetch(remoteURL(y),{method:'PUT',headers:{'Content-Type':'application/json','if-match':etag},body:JSON.stringify(sealed),cache:'no-store',referrerPolicy:'no-referrer'});
+  if(response.status===412)continue;
+  if(!response.ok)throw Error('Firebase 寫入失敗（'+response.status+'）；原始資料未由本程式覆寫，請重新連線。');
+  await cpPut(y,sealed);
+  return next;
+ }
+ throw statusError('目前有多人同時執行修改，請稍候重試。未覆蓋其他人的資料。');
+}
+async function getSnap(y){if(accessMode==='login')throw Error('請先輸入開啟密碼。');return cloud?(await readCloud(y,cloud)).snap:readLocal(y)}
+async function api(path,body){
+ if(accessMode==='login')throw Error('請先輸入開啟密碼。');
+ if(!body){const y=Number(path.split('year=')[1]),snap=await getSnap(y);return path.includes('/history')?{events:historyRecords(snap)}:{records:latestRecords(snap),user:{name:editorName}}}
+ const y=Number(body.year),user=currentUser(),c=cloud,requestID=body.request_id||newID(),transform=s=>planChange(s,body,user,requestID);
+ const next=c?await writeCloud(y,c,transform,requestID):await writeLocal(y,transform);
+ const record=next.events[requestID+'_1']||latestRecords(next).find(x=>x.entity_id===(body.op==='create'?requestID:body.id));
+ const current=record&&latestRecords(next).find(x=>x.entity_id===record.entity_id);
+ return {ok:true,record,current};
+}
+async function refresh({quiet=false}={}){const seq=++reqSeq, y=year, epoch=modeEpoch;if(accessMode==='login'){sync('','尚未解鎖');render('輸入共用密碼即可進入。');return}if(!quiet)sync('','正在同步…');try{const data=await api('/api/state?year='+y);if(y!==year||epoch!==modeEpoch||seq<appliedSeq)return;appliedSeq=seq;records=data.records;loaded=true;const name=data.user.name;$('user-name').textContent=name;$('avatar').textContent=Array.from(name)[0]||'協';sync('good',cloud?'雲端已同步':'已載入本機資料');$('mode-info').textContent=cloud?'Firebase 雲端協作・輸入自動儲存':'本機模式 · 只有本機瀏覽器可見';render()}catch(e){if(y!==year||epoch!==modeEpoch||seq<appliedSeq)return;sync('bad',loaded?'讀取失敗｜保留已載入資料':'尚未載入');if(!loaded)render(e.message);if(!quiet)showToast(e.message,true)}}
+function setYear(y){if(y<2000||y>2100||saving)return;year=y;records=[];loaded=false;$('search').value='';$('owner-filter').value='';$('year-title').textContent=y;$('year-select').value=y;render();refresh();startLive()}
+function render(msg=''){const rows=sortRows(), courses=activeCourses(), filter=$('owner-filter').value, q=$('search').value.trim().toLowerCase();$('year-title').textContent=year;$('row-count').textContent=loaded?rows.length:'—';$('course-count').textContent=loaded?courses.length:'—';$('month-count').textContent=loaded?new Set(courses.map(x=>x.month)).size+' / 12':'—';
+const owners=[...new Set(rows.map(r=>r.owner).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-Hant'));$('owner-filter').innerHTML='<option value="">全部負責人</option>'+owners.map(o=>'<option value="'+esc(o)+'">'+esc(o)+'</option>').join('');if(owners.includes(filter))$('owner-filter').value=filter;
+const vis=rows.filter(r=>(!$('owner-filter').value||r.owner===$('owner-filter').value)&&(!q||[r.title,r.owner,...courses.filter(c=>c.row_id===r.entity_id).flatMap(c=>[c.title,c.note])].join(' ').toLowerCase().includes(q)));
+$('month-head').innerHTML='<th scope="col">課程體系 / 負責人</th>'+Array.from({length:12},(_,i)=>'<th scope="col" class="quarter-'+(Math.floor(i/3)+1)+'"><span class="month-label">'+(i+1)+' 月</span><span class="month-count">'+courses.filter(c=>c.month===i+1).length+' 門</span></th>').join('');
+$('calendar').hidden=!vis.length;$('empty').hidden=!!vis.length;
+if(!vis.length){let title=loaded?(rows.length?'找不到符合的體系':'開始規劃年度課程'):'正在載入年度資料';let desc=loaded?(rows.length?'請調整搜尋或負責人篩選條件。':'先新增一個課程體系，再逐月填入課程。<br>同月份可以安排多門課程；輸入後立即自動同步。'):(msg?esc(msg):'正在讀取資料，請稍候。');if(msg&&!loaded)title=accessMode==='login'?'年度課程安排協作表':'暫時無法載入';
+$('empty').innerHTML='<div class="empty-icon">'+icon('calendar')+'</div><h3>'+title+'</h3><p>'+desc+'</p>'+(loaded&&!rows.length?'<button class="primary" data-act="add-row">'+icon('plus')+'新增第一個課程體系</button>':accessMode==='login'?'<button class="primary" data-act="login">輸入開啟密碼</button>':'');return}
+$('rows').innerHTML=vis.map(r=>{const idx=rows.findIndex(x=>x.entity_id===r.entity_id);return '<tr><td class="rowhead"><div class="row-line"><span class="row-num">'+(idx+1)+'</span><div><div class="row-title">'+esc(r.title)+'</div><div class="row-owner">'+esc(r.owner||'未指定負責人')+'</div></div></div><div class="row-tools"><button class="mini" title="整列上移" aria-label="整列上移" data-act="up" data-id="'+r.entity_id+'" '+(idx===0?'disabled':'')+'>'+icon('up')+'</button><button class="mini" title="整列下移" aria-label="整列下移" data-act="down" data-id="'+r.entity_id+'" '+(idx===rows.length-1?'disabled':'')+'>'+icon('down')+'</button><button class="mini" data-act="edit-row" data-id="'+r.entity_id+'">'+icon('edit')+'編輯</button><button class="mini" title="封存整列" data-act="archive" data-id="'+r.entity_id+'">'+icon('archive')+'</button></div></td>'+Array.from({length:12},(_,i)=>'<td><div class="cards">'+courses.filter(c=>c.row_id===r.entity_id&&c.month===i+1).map(c=>'<button class="course" data-act="edit-course" data-id="'+c.entity_id+'" title="'+esc(c.title+(c.note?'：'+c.note:''))+'">'+esc(c.title)+(c.note?'<small>有備註</small>':'')+'</button>').join('')+'<button class="add-cell" data-act="add-course" data-id="'+r.entity_id+'" data-month="'+(i+1)+'">'+icon('plus')+'新增課程</button></div></td>').join('')+'</tr>'}).join('');
+}
+function setDialog(title,body,footer,wide=false){$('modal-title').textContent=title;$('modal-body').innerHTML=body;$('modal-footer').innerHTML=footer;$('dialog').classList.toggle('wide',wide);if(!$('dialog').open)$('dialog').showModal()}
+const cancel='<button type="button" data-close>取消</button>',save='<button type="submit" class="primary">儲存</button>';
+function editorFooter(){return '<span id="auto-status" style="flex:1;color:#64748b;font-size:13px;line-height:1.5">輸入後自動儲存</span><button type="button" id="auto-retry" hidden>重試同步</button><button type="button" data-auto-close class="primary">完成</button>'}
+function openRow(r){
+ modal={type:'row',record:r,auto:true,last:null,attempt:null,busy:false,dirty:false,timer:null,closeRequested:false};
+ setDialog(r?'編輯課程體系':'新增課程體系','<label>課程體系名稱<input required maxlength="200" id="title-input" placeholder="例如：管理職能發展" value="'+esc(r?.title)+'"></label><label>負責人（選填）<input id="owner-input" maxlength="100" placeholder="輸入負責人姓名或單位" value="'+esc(r?.owner)+'"></label><p class="hint">輸入後約 0.4 秒自動儲存。每個體系為完整一列，上下移動時所有月份一起移動。</p>',editorFooter());
+ initAutoEditor();
+}
+function openCourse(r,row,month){
+ modal={type:'course',record:r,row,month,auto:true,last:null,attempt:null,busy:false,dirty:false,timer:null,closeRequested:false};
+ setDialog(r?'編輯課程':'新增課程','<p class="hint">'+esc(row.title)+'</p><label>月份<select id="month-input">'+Array.from({length:12},(_,i)=>'<option value="'+(i+1)+'" '+((r?.month??month)===i+1?'selected':'')+'>'+(i+1)+' 月</option>').join('')+'</select></label><label>課程名稱<input required maxlength="200" id="title-input" placeholder="請輸入課程名稱" value="'+esc(r?.title)+'"></label><label>備註（選填）<textarea id="note-input" maxlength="500" placeholder="例如：講師、規劃內容或課程形式">'+esc(r?.note)+'</textarea></label><p class="hint">不需要按儲存。暫停輸入約 0.4 秒即自動寫入，同月份可新增不限門數。</p>',(r?'<button type="button" class="danger" data-act="archive" data-id="'+r.entity_id+'">'+icon('archive')+'封存課程</button>':'')+editorFooter());
+ initAutoEditor();
+}
+function editorPayload(m){
+ const r=m.record,title=$('title-input').value;
+ if(m.type==='row')return {op:r?'edit':'create',kind:'row',id:r?.entity_id,revision:r?.revision,title,owner:$('owner-input').value};
+ return {op:r?'edit':'create',kind:'course',id:r?.entity_id,revision:r?.revision,row_id:m.row.entity_id,month:Number($('month-input').value),title,note:$('note-input').value};
+}
+function fingerprint(b){return JSON.stringify({title:trim(b.title,200),owner:trim(b.owner,100),note:trim(b.note,500),month:b.month??0})}
+function autoStatus(text,kind='normal'){const el=$('auto-status');if(el){el.textContent=text;el.style.color=kind==='error'?'#ae3939':kind==='good'?'#13805a':'#64748b'}if($('auto-retry'))$('auto-retry').hidden=kind!=='error'}
+function initAutoEditor(){
+ const m=modal;m.last=fingerprint(editorPayload(m));m.lastTitle=trim($('title-input').value,200);
+ const controls=$('modal-body').querySelectorAll('input,textarea,select');
+ for(const el of controls){
+  el.addEventListener('compositionstart',()=>{m.composing=true;clearTimeout(m.timer)});
+  el.addEventListener('compositionend',()=>{m.composing=false;queueAuto(m)});
+  el.addEventListener('input',e=>{if(!e.isComposing&&!m.composing)queueAuto(m)});
+  el.addEventListener('change',()=>{if(!m.composing)queueAuto(m)});
+ }
+ $('auto-retry').onclick=()=>{m.conflict=false;flushAuto(m)};
+ $('title-input').focus();
+}
+function queueAuto(m){
+ if(modal!==m||!m.auto)return;
+ clearTimeout(m.timer);m.dirty=true;
+ if(!trim($('title-input').value,200)){autoStatus(m.record?'名稱不可空白，原已儲存資料保留':'請先輸入課程／體系名稱');return}
+ autoStatus('輸入中…即將自動同步');
+ m.timer=setTimeout(()=>flushAuto(m),400);
+}
+async function flushAuto(m){
+ if(modal!==m||!m.auto||m.composing)return false;
+ clearTimeout(m.timer);
+ if(m.busy){m.dirty=true;return false}
+ const b=editorPayload(m),title=trim(b.title,200),fp=fingerprint(b);
+ if(!title&&!m.attempt){
+  if(!m.record&&fp===m.last){m.dirty=false;if(m.closeRequested)$('dialog').close();return true}
+  if(!m.record&&m.closeRequested&&!trim(b.owner,100)&&!trim(b.note,500)){$('dialog').close();return true}
+  autoStatus('名稱不可空白，未覆寫原資料。','error');return false;
+ }
+ // First non-empty text creates one stable ID; all later keystrokes edit that same record.
+ if(m.record&&fp===m.last&&!m.attempt&&!m.conflict){m.dirty=false;autoStatus(cloud?'已儲存到 Firebase':'已儲存到本機','good');if(m.closeRequested)$('dialog').close();return true}
+ if(m.conflict){autoStatus('同一項目已被其他人更新。請重新開啟後編輯，草稿仍在。','error');return false}
+ m.busy=true;saving=true;m.dirty=false;
+ // A lost network response may still have committed; repeat the same operation ID
+ // AND original payload before applying newer typing. This prevents duplicated rows/courses.
+ if(!m.attempt)m.attempt={id:newID(),payload:{...b},fp,title};
+ const pending=m.attempt,requestID=pending.id;
+ autoStatus(cloud?'正在寫入 Firebase…':'正在儲存…');
+ try{
+  const result=await api('/api/change',{...pending.payload,year,request_id:requestID});
+  if(!result.record)throw Error('已送出但未取得確認紀錄，請重試。');
+  m.record=result.record;m.attempt=null;m.last=pending.fp;m.lastTitle=pending.title;
+  if(result.current&&result.current.revision!==result.record.revision){
+   m.conflict=true;
+   throw statusError('其他人已更新這個項目。請關閉並重新開啟查看最新資料，未覆寫他人的修改。');
+  }
+  autoStatus(cloud?'已儲存到 Firebase':'已儲存到本機','good');
+  await refresh({quiet:true});
+  if(modal!==m)return true;
+  const latest=fingerprint(editorPayload(m));m.dirty=latest!==m.last;
+  if(m.dirty){m.timer=setTimeout(()=>flushAuto(m),120)}else if(m.closeRequested)$('dialog').close();
+  return !m.dirty;
+ }catch(e){
+  if(e.status===409)m.conflict=true;
+  m.dirty=true;autoStatus(e.message,'error');showToast(e.message,true);return false;
+ }finally{m.busy=false;saving=false}
+}
+function requestEditorClose(m){
+ if(!m?.auto)return $('dialog').close();
+ m.closeRequested=true;
+ if(m.busy)return;
+ const b=editorPayload(m);
+ if(!m.record&&!trim(b.title,200)&&!m.attempt){if(!trim(b.owner,100)&&!trim(b.note,500)||confirm('尚未輸入名稱。關閉會放棄未同步的內容，現有資料不會刪除。是否關閉？'))$('dialog').close();else m.closeRequested=false;return}
+ if(m.record&&fingerprint(b)===m.last&&!m.attempt&&!m.conflict){$('dialog').close();return}
+ if(m.conflict){
+  if(confirm('此項目已被其他人修改。關閉會放棄尚未同步的草稿，已儲存的 Firebase 資料不會刪除。是否關閉？'))$('dialog').close();
+  else m.closeRequested=false;
+  return;
+ }
+ if(!trim(b.title,200)&&m.record&&!m.attempt){
+  if(confirm('名稱空白無法同步。是否放棄這次未同步的空白修改，保留原本已儲存內容？'))$('dialog').close();
+  else m.closeRequested=false;return;
+ }
+ flushAuto(m);
+}
+function openArchive(r){modal={type:'archive',record:r};setDialog('確認封存'+(r.kind==='row'?'課程體系':'課程'),'<p>確定封存「<strong>'+esc(r.title)+'</strong>」？</p><p class="hint">'+(r.kind==='row'?'該體系與所有月份課程將暫時從排程表隱藏。':'此課程會暫時從排程表隱藏。')+'資料與所有修改紀錄都會保留，可到「紀錄與還原」復原。 </p>',cancel+'<button type="submit" class="danger">確認封存</button>')}
+async function saveChange(b,close=true){if(saving)return false;saving=true;const buttons=[...document.querySelectorAll('#dialog button')];buttons.forEach(x=>x.disabled=true);try{const fingerprint=JSON.stringify(b);if(modal&&modal.fingerprint!==fingerprint){modal.fingerprint=fingerprint;modal.requestID=newID()}await api('/api/change',{...b,year,request_id:modal?.requestID||newID()});if(close&&$('dialog').open)$('dialog').close();showToast(b.op==='move'?'整列已移動':b.op==='archive'?'已封存，可從紀錄還原':b.op==='restore'?'已還原為新版本':(cloud?'已儲存並同步':'已儲存到本機'));await refresh({quiet:true});return true}catch(e){showToast(e.message,true);if($('dialog').open){document.querySelector('#modal-body .error-text')?.remove();const el=document.createElement('div');el.className='error-text';el.textContent=e.message;$('modal-body').prepend(el)}await refresh({quiet:true});return false}finally{saving=false;buttons.forEach(x=>x.disabled=false)}}
+$('modal-form').addEventListener('submit',e=>{e.preventDefault();if(!modal)return;if(modal.auto){flushAuto(modal);return}const r=modal.record;if(modal.type==='row'){saveChange({op:r?'edit':'create',kind:'row',id:r?.entity_id,revision:r?.revision,title:$('title-input').value,owner:$('owner-input').value})}else if(modal.type==='course'){saveChange({op:r?'edit':'create',kind:'course',id:r?.entity_id,revision:r?.revision,row_id:modal.row.entity_id,month:Number($('month-input').value),title:$('title-input').value,note:$('note-input').value})}else if(modal.type==='archive'){saveChange({op:'archive',id:r.entity_id,revision:r.revision})}else if(modal.type==='restore'){saveChange({op:'restore',id:r.entity_id,revision:r.revision,target_revision:modal.target.revision})}});
+async function openHistory(){if(accessMode==='login'){openSettings();return}if(historyBusy)return;historyBusy=true;modal={type:'history'};setDialog('修改紀錄與還原','<p class="hint">每次新增、修改、排序或封存都保留完整版本。還原會新增一個版本，不覆蓋歷史。</p><p>載入紀錄中…</p>','<button type="button" data-close>關閉</button>',true);try{await refresh({quiet:true});const d=await api('/api/history?year='+year);if(modal?.type!=='history'||!$('dialog').open)return;const map={create:'新增',edit:'編輯',move:'整列移動',archive:'封存',restore:'還原'};window.historyEvents=d.events;$('modal-body').innerHTML='<p class="hint">每筆歷史變更。點選任何非封存歷史版本可還原內容；整列排序使用表格左側上移／下移。</p><div class="history-list">'+(d.events.length?d.events.map((e,i)=>{const cur=getRec(e.entity_id),canRestore=cur&&cur.revision!==e.revision&&!e.archived;return '<div class="history-entry"><span class="pill '+(e.archived?'archive':'')+'">'+(map[e.action]||e.action)+'</span><div style="flex:1;min-width:150px"><strong>'+esc(e.title)+'</strong><small>'+esc(e.kind==='row'?'課程體系':(getRec(e.row_id)?.title||'課程')+' · '+e.month+' 月')+' · 版本 '+e.revision+' · '+esc(e.actor_name)+' · '+esc(new Date(e.updated_at).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false}))+'</small></div>'+(canRestore?'<button class="mini" type="button" data-act="restore" data-event="'+i+'">還原此版本</button>':(cur?.revision===e.revision?'<span class="pill">目前版本</span>':''))+'</div>'}).join(''):'<p class="hint">目前尚無修改紀錄。</p>')+'</div>'}catch(e){$('modal-body').textContent=e.message}finally{historyBusy=false}}
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act],[data-close],[data-auto-close]');if(!b||b.disabled)return;if(b.hasAttribute('data-auto-close')||(b.hasAttribute('data-close')&&modal?.auto)){requestEditorClose(modal);return}if(saving)return;if(b.hasAttribute('data-close')){$('dialog').close();return}const act=b.dataset.act,r=getRec(b.dataset.id);if(act==='login')openSettings();else if(act==='add-row')openRow();else if(act==='edit-row'&&r)openRow(r);else if(act==='add-course'&&r)openCourse(null,r,Number(b.dataset.month));else if(act==='edit-course'&&r)openCourse(r,getRec(r.row_id),r.month);else if(act==='archive'&&r){if(modal?.auto&&fingerprint(editorPayload(modal))!==modal.last){showToast('請先完成自動同步，再封存課程。',true);return}openArchive(getRec(r.entity_id)||r);}else if((act==='up'||act==='down')&&r){const rows=sortRows(),i=rows.findIndex(x=>x.entity_id===r.entity_id),other=rows[i+(act==='up'?-1:1)];if(other)saveChange({op:'move',id:r.entity_id,revision:r.revision,other_id:other.entity_id,other_revision:other.revision},false)}else if(act==='restore'){const target=window.historyEvents?.[Number(b.dataset.event)],cur=target&&getRec(target.entity_id);if(!target||!cur)return;modal={type:'restore',record:cur,target};setDialog('確認還原歷史版本','<p>將「<strong>'+esc(target.title)+'</strong>」還原至版本 '+target.revision+' 的內容？</p><p class="hint">目前內容仍會保留在歷史紀錄；課程體系排序維持現狀。</p>',cancel+'<button type="submit" class="primary">確認還原</button>')}})
+$('add-row').onclick=()=>accessMode==='login'?openSettings():loaded?openRow():showToast('資料尚未載入，請稍候。',true);
+$('history').onclick=openHistory;$('refresh').onclick=()=>refresh();$('print').onclick=()=>window.print();$('search').oninput=()=>render();$('owner-filter').onchange=()=>render();
+for(let y=2000;y<=2100;y++)$('year-select').add(new Option(y+' 年',y));$('year-select').value=year;$('year-select').onchange=e=>setYear(Number(e.target.value));$('prev-year').onclick=()=>setYear(year-1);$('next-year').onclick=()=>setYear(year+1);
+let liveSource=null,liveTimer=null;
+function stopLive(){if(liveSource){liveSource.close();liveSource=null}clearTimeout(liveTimer)}
+function startLive(){
+ stopLive();if(!cloud||typeof EventSource==='undefined')return;
+ const epoch=modeEpoch,y=year;
+ try{
+  const es=new EventSource(remoteURL(y));liveSource=es;
+  const changed=()=>{if(epoch!==modeEpoch||y!==year||!cloud)return;clearTimeout(liveTimer);liveTimer=setTimeout(()=>{if(!saving&&!document.hidden)refresh({quiet:true})},80)};
+  es.addEventListener('put',changed);es.addEventListener('patch',changed);
+  es.addEventListener('cancel',()=>{es.close();if(liveSource===es)liveSource=null});
+  es.addEventListener('auth_revoked',()=>{es.close();if(liveSource===es)liveSource=null});
+ }catch{}
+}
+function switchMode(){
+ records=[];loaded=false;appliedSeq=0;$('user-name').textContent=accessMode==='login'?'尚未解鎖':editorName;
+ $('avatar').textContent=accessMode==='login'?'鎖':'協';
+ $('mode-info').textContent=cloud?'Firebase 雲端協作 · 自動同步':accessMode==='login'?'尚未解鎖':'本機模式 · 不會上傳';
+ $('share').innerHTML=icon('users')+(accessMode==='login'?'輸入密碼':'協作設定');
+ render();refresh();startLive();
+}
+function openSettings(){
+ if(saving)return;modal={type:'settings'};
+ if(accessMode==='login'){
+  setDialog('年度課程安排協作表','<p style="color:#60748a;margin:0;line-height:1.7">輸入共用開啟密碼即可參與課程安排。無須註冊或登入個人帳號。</p><label>開啟密碼<input id="gate-pass" type="password" inputmode="numeric" autocomplete="off" placeholder="請輸入密碼"></label><p class="hint">資料預設直接與 Training Firebase 共同資料庫同步。</p>','<button type="button" class="primary" id="gate-unlock">進入協作表</button>');
+  const go=async()=>{if(saving)return;saving=true;const btn=$('gate-unlock');btn.disabled=true;btn.textContent='正在解鎖…';try{await unlock($('gate-pass').value);$('gate-pass').value='';$('dialog').close();switchMode()}catch(e){showToast(e.message,true);document.querySelector('#modal-body .error-text')?.remove();const el=document.createElement('div');el.className='error-text';el.textContent=e.message;$('modal-body').prepend(el)}finally{saving=false;btn.disabled=false;btn.textContent='進入協作表'}};
+  $('gate-unlock').onclick=go;$('gate-pass').onkeydown=e=>{if(e.key==='Enter'){e.preventDefault();go()}};$('gate-pass').focus();
+  return;
+ }
+ setDialog('協作設定','<div style="padding:12px;border-radius:8px;background:#edf5ff;color:#214e87;font-size:14px;line-height:1.65"><b>'+(cloud?'Firebase 雲端協作':'本機離線模式')+'</b><br>所有知道共用開啟密碼的人都可以編輯全部體系。不需要帳號。</div><label>編輯者顯示名稱（選填）<input id="editor-name" maxlength="100" value="'+esc(editorName)+'"></label><p class="hint">名稱僅為方便辨別編輯紀錄，不是經過身分認證。</p><button type="button" id="save-name">更新顯示名稱</button>'+
+ '<button type="button" id="switch-storage">'+(cloud?'切換本機模式（不會同步）':'回到 Firebase 協作模式')+'</button><button type="button" id="relock">重新鎖定</button>'+
+ '<details><summary style="cursor:pointer;font-weight:700">資料庫與安全說明</summary><p class="hint">本版使用 Training 專案內獨立節點 <b>annualCoursePlanner_v1_3/years</b>，不讀寫其他系統。輸入後會即時自動儲存，資料以 AES-GCM 密文存於 Firebase 並有本機檢查點。共用四位數密碼僅可防一般誤入；Firebase 根規則若仍公開，任何人可能直接刪改資料，此密碼與加密不等於真正伺服器權限，勿存放機密或敏感個資。需要真正存取控制時須另加伺服器端認證。</p></details>','<button type="button" data-close>關閉</button>');
+ $('save-name').onclick=()=>{editorName=trim($('editor-name').value,100)||'協作者 '+editorID.slice(0,4).toUpperCase();try{localStorage.setItem('AnnualTrainingPlanner_v1_3_name',editorName)}catch{}$('user-name').textContent=editorName;showToast('顯示名稱已更新')};
+ $('switch-storage').onclick=()=>{if(cloud){if(!confirm('本機模式的資料不會上傳 Firebase。要切換嗎？'))return;setLocal()}else setCloud();$('dialog').close();switchMode()};
+ $('relock').onclick=()=>{setLogin();$('dialog').close();switchMode();openSettings()};
+}
+$('share').onclick=openSettings;
+function downloadBackup(snap){const a=document.createElement('a'),data={format:'AnnualTrainingPlannerBackup',version:1,year,snapshot:snap,savedAt:new Date().toISOString()};a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=year+'年度課程計畫_完整歷史備份_v1.3.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function openBackup(){if(saving)return;if(accessMode==='login'){openSettings();return}modal={type:'backup'};setDialog('年度備份與匯入','<p class="hint">備份包含選定年度的所有體系、課程、排序、封存及完整歷史。可在空白年度匯入，以避免覆寫任何既有資料。</p><button type="button" id="backup-download">下載 '+year+' 年度完整備份（JSON）</button>'+(cloud?'<button type="button" id="cp-download">下載本機最後一次雲端檢查點</button>':'')+'<label>選擇 '+year+' 年度的備份<input id="backup-file" type="file" accept=".json,application/json"></label><button type="button" id="backup-import" class="primary">匯入至目前空白年度</button><p class="hint">目前為 '+(cloud?'雲端協作模式（共同年度）':'本機模式')+'；匯入前會再次檢查此年度沒有任何歷史紀錄。</p>','<button type="button" data-close>關閉</button>');
+ $('backup-download').onclick=async()=>{try{downloadBackup(await getSnap(year));showToast('完整備份已下載')}catch(e){showToast(e.message,true)}};
+ if($('cp-download'))$('cp-download').onclick=async()=>{try{const raw=await cpGet(year);if(!raw)throw Error('此年度尚無本機雲端檢查點。');downloadBackup(await decodeEnvelope(raw,year,sessionKey));showToast('檢查點已下載')}catch(e){showToast(e.message,true)}};
+ $('backup-import').onclick=async()=>{if(saving)return;const f=$('backup-file').files[0];if(!f){showToast('請先選擇備份檔',true);return}if(f.size>20*1024*1024){showToast('備份超過 20 MB，為避免瀏覽器負荷已停止。',true);return}saving=true;try{const data=JSON.parse(await f.text());if(data.format!=='AnnualTrainingPlannerBackup'||data.year!==year)throw Error('備份年度或格式不符。請先切換正確年度。');const s=safeSnap(data.snapshot);latestRecords(s);for(const r of allEvents(s)){if(r.year!==year||!r.title||!r.updated_at||!r.entity_id||!/^[-a-f0-9]{20,64}$/i.test(r.entity_id)||!/^[-a-f0-9]{20,64}$/i.test(r.row_id))throw Error('備份包含無效資料。')}const transform=old=>{if(allEvents(old).length)throw Error('此年度已有資料或歷史，為保護既有內容，已停止匯入。');return s};if(cloud)await writeCloud(year,cloud,transform,undefined,true);else await writeLocal(year,transform);$('dialog').close();await refresh({quiet:true});showToast('已匯入完整年度備份')}catch(e){showToast(e.message,true)}finally{saving=false}};
+}
+$('backup').onclick=openBackup;
+$('export').onclick=()=>{if(!loaded){showToast('尚未載入資料',true);return}const courses=activeCourses(),qs=s=>{s=String(s??'');if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};const data=[['課程體系','負責人',...Array.from({length:12},(_,i)=>(i+1)+'月')],...sortRows().map(r=>[r.title,r.owner,...Array.from({length:12},(_,i)=>courses.filter(c=>c.row_id===r.entity_id&&c.month===i+1).map(c=>c.title+(c.note?'（'+c.note+'）':'')).join('\n'))])];const f=new Blob(['\uFEFF'+data.map(row=>row.map(qs).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=year+'年度課程計畫_v1.3.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+$('dialog').addEventListener('close',()=>{if(modal?.timer)clearTimeout(modal.timer);modal=null});
+$('dialog').addEventListener('cancel',e=>{if(modal?.auto){e.preventDefault();requestEditorClose(modal)}else if(saving)e.preventDefault()});
+window.addEventListener('beforeunload',e=>{if(modal?.auto&&(modal.busy||modal.dirty)){e.preventDefault();e.returnValue=''}});
+function startup(){switchMode();openSettings()}
+startup();setInterval(()=>{if(!document.hidden&&!saving&&accessMode!=='login')refresh({quiet:true})},2500);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!saving&&accessMode!=='login')refresh({quiet:true})});
+</script>
+</body>
+</html>
