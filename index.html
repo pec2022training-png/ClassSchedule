@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="年度課程安排協作表，共同規劃每月的培訓課程。">
-<title>年度課程安排協作表 v1.6</title>
+<title>年度課程安排協作表 v1.7</title>
 <meta name="referrer" content="no-referrer">
 <style>
 :root{--bg:#f3f6fa;--surface:#fff;--ink:#202e40;--muted:#64748b;--line:#dce3ec;--blue:#235fb3;--navy:#19365a;--light:#e8f0fb;--green:#13805a;--danger:#ae3939;--shadow:0 10px 30px #263b5510;font-family:"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink);font-size:15px}*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;background:var(--bg);min-width:320px}button,input,select,textarea{font:inherit}button{cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid var(--line);background:#fff;border-radius:7px;padding:9px 12px;color:var(--ink);font-weight:650;white-space:nowrap}button:hover{background:#eef4fb;border-color:#96b2d9}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #aac9fc;outline-offset:2px}button:disabled{opacity:.4;cursor:not-allowed}button.primary{border-color:var(--blue);background:var(--blue);color:white}button.primary:hover{background:#194d96}button.danger{color:var(--danger)}.icon{width:18px;height:18px;display:inline-block;vertical-align:middle;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;fill:none;flex-shrink:0}.topbar{height:76px;background:#fff;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;padding:0 30px;gap:16px}.brand{display:flex;align-items:center;gap:13px}.logo{width:42px;height:42px;display:grid;place-items:center;background:var(--navy);color:white;border-radius:10px}.logo .icon{width:24px;height:24px}.brand h1{font-size:1.15rem;margin:0;letter-spacing:.015em;font-weight:800}.brand p{font-size:13px;margin:4px 0 0;color:var(--muted)}.user{display:flex;align-items:center;gap:10px;color:var(--muted);font-size:14px}.avatar{height:36px;width:36px;display:grid;place-items:center;background:var(--light);color:var(--blue);border-radius:50%;font-weight:750}.main{max-width:1920px;margin:auto;padding:27px 30px 24px}.intro{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:22px}.eyebrow{font-size:13px;letter-spacing:.11em;font-weight:800;color:var(--blue);margin-bottom:7px}.intro h2{font-size:30px;letter-spacing:-.025em;margin:0 0 6px}.intro p{margin:0;color:var(--muted);line-height:1.65}.actions{display:flex;flex-wrap:wrap;justify-content:end;gap:8px}.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin-bottom:20px}.stat{background:white;border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 3px 12px #18375404}.stat small{color:var(--muted);font-size:14px}.stat strong{display:block;font-size:28px;line-height:1.15;margin-top:5px;font-weight:780;color:var(--navy);font-variant-numeric:tabular-nums}.stat-icon{width:42px;height:42px;border-radius:10px;background:#ebf2fd;display:grid;place-items:center;color:var(--blue)}.stat-icon .icon{width:22px;height:22px}.panel{border:1px solid var(--line);border-radius:12px;background:white;box-shadow:var(--shadow);overflow:hidden}.toolbar{padding:16px;display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--line);flex-wrap:wrap}.filters,.utility{display:flex;align-items:center;gap:9px;flex-wrap:wrap}.year-box{display:flex;align-items:center;background:#f5f7fb;border:1px solid var(--line);border-radius:7px;overflow:hidden}.year-box button{border:none;background:transparent;padding:9px}.year-box select{appearance:none;background:transparent;border:none;text-align:center;font-weight:750;padding:8px 6px;color:var(--navy);cursor:pointer}.search{display:flex;align-items:center;gap:7px;border:1px solid var(--line);border-radius:7px;color:var(--muted);background:#fff;padding:0 10px}.search input{border:none;outline:none!important;height:39px;width:180px;color:var(--ink);min-width:0}.sync{display:flex;align-items:center;gap:7px;font-size:13px;color:var(--muted);padding:4px 6px}.dot{width:8px;height:8px;border-radius:50%;background:#94a3b8;flex-shrink:0}.dot.good{background:#159461}.dot.bad{background:#cf6543}.scroll{overflow:auto;max-height:calc(100dvh - 315px);min-height:280px;scrollbar-color:#b3c3d9 #eef2f7;overscroll-behavior:contain}table{border-collapse:separate;border-spacing:0;table-layout:fixed;width:100%;min-width:1450px}.headcol{width:250px}thead th{position:sticky;top:0;z-index:3;background:#f2f6fc;color:var(--navy);text-align:center;padding:13px 5px 10px;border-bottom:1px solid var(--line);border-right:1px solid #e0e8f3;white-space:nowrap;font-size:14px}.month-label{font-weight:800;font-size:15px}.month-count{color:var(--muted);font-size:12px;display:block;margin-top:3px;font-weight:500}.quarter-2,.quarter-4{background:#edf3fb}thead th:first-child{z-index:5;text-align:left;padding-left:17px;left:0;background:#e8eff9}tbody td{vertical-align:top;border-right:1px solid #e2e8f0;border-bottom:1px solid #e2e8f0;padding:7px;min-height:88px}tbody tr:nth-child(even) td:not(:first-child){background:#fafcfe}.rowhead{position:sticky;left:0;z-index:2;box-shadow:3px 0 7px #172e5010;background:#fff;padding:12px 11px!important;border-right:1px solid #ccd9e9!important}tbody tr:nth-child(even) .rowhead{background:#f7f9fc}.row-line{display:flex;align-items:flex-start;gap:9px}.row-num{font-size:12px;color:#7d8fa9;background:#edf2f8;border-radius:5px;display:flex;align-items:center;justify-content:center;min-width:24px;height:24px;padding:0 4px;font-weight:750}.row-title{font-size:15px;font-weight:780;line-height:1.5;overflow-wrap:anywhere}.row-owner{font-size:13px;color:var(--muted);line-height:1.5;margin-top:3px;overflow-wrap:anywhere}.row-tools{display:flex;gap:4px;margin-top:10px;padding-left:32px;flex-wrap:wrap}.mini{padding:4px 6px;gap:3px;height:29px;font-size:12px;color:#546780;border-color:#e0e6ef}.mini .icon{width:14px;height:14px}.cards{display:flex;flex-direction:column;gap:5px;min-height:64px}.course{white-space:normal;text-align:left;display:block;width:100%;padding:8px 8px 8px 9px;border:1px solid #cddff7;border-left:3px solid #2f70c5;border-radius:6px;background:#edf5ff;color:#204b87;font-size:14px;font-weight:650;line-height:1.4;overflow-wrap:anywhere}.course:hover{background:#e0eeff}.course small{display:block;font-size:11px;margin-top:3px;font-weight:500;color:#6680a2}.add-cell{border:1px dashed #d1ddec;background:transparent;color:#8094af;font-size:12px;font-weight:600;width:100%;min-height:32px;padding:5px;white-space:normal}.add-cell:hover{border-color:#78a5de;background:#edf5ff;color:var(--blue)}.add-cell .icon{width:14px;height:14px}.empty{padding:50px 20px;min-height:290px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center}.empty-icon{display:grid;place-items:center;width:64px;height:64px;background:#ebf2fc;border-radius:16px;color:#6188bd}.empty-icon .icon{width:33px;height:33px}.empty h3{margin:3px 0 0;font-size:20px}.empty p{margin:0;color:var(--muted);line-height:1.7}.empty button{margin-top:7px}.foot{border-top:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 16px;font-size:13px;color:var(--muted);background:#fbfcfe;flex-wrap:wrap}.legend{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.swatch{width:11px;height:11px;background:#e2edff;border:1px solid #9abce9;border-radius:3px}.toast{position:fixed;bottom:24px;left:50%;transform:translateX(-50%);z-index:20;background:#223954;color:#fff;border-radius:9px;padding:13px 19px;box-shadow:0 12px 32px #102b4540;max-width:calc(100vw - 28px);font-size:14px;line-height:1.55}.toast[hidden]{display:none}.toast.error{background:#9c3737}dialog{border:1px solid var(--line);border-radius:14px;padding:0;width:min(520px,calc(100% - 28px));box-shadow:0 24px 80px #0e243d44;color:var(--ink);max-height:90vh}dialog::backdrop{background:#10263c66}dialog.wide{width:min(900px,calc(100% - 28px))}.modal-header{display:flex;align-items:center;justify-content:space-between;padding:20px 22px;border-bottom:1px solid var(--line);gap:12px}.modal-header h3{margin:0;font-size:19px}.close{font-size:23px;padding:3px 10px;font-weight:400;border:none;color:var(--muted)}.modal-body{padding:20px 22px;display:flex;flex-direction:column;gap:15px}.modal-body label{font-size:14px;font-weight:700;display:flex;flex-direction:column;gap:7px}.modal-body input,.modal-body textarea,.modal-body select{width:100%;border:1px solid #cbd6e4;border-radius:7px;padding:10px 12px;background:white;color:var(--ink)}textarea{min-height:80px;resize:vertical}.hint{font-size:13px;color:var(--muted);line-height:1.65;margin:0}.modal-footer{padding:14px 22px;background:#f8fafc;border-top:1px solid var(--line);display:flex;gap:8px;align-items:center;justify-content:flex-end;flex-wrap:wrap}.spacer{flex:1}.history-list{max-height:55vh;overflow:auto;display:flex;flex-direction:column;gap:8px}.history-entry{display:flex;gap:12px;align-items:center;padding:12px;border:1px solid var(--line);border-radius:8px;line-height:1.45}.history-entry strong{display:block;overflow-wrap:anywhere}.history-entry small{display:block;color:var(--muted);font-size:12px;margin-top:3px}.pill{font-size:12px;border-radius:6px;padding:4px 7px;background:#e8effa;color:#45638e;font-weight:700;white-space:nowrap}.pill.archive{background:#fff0e9;color:#a84c30}.error-text{background:#fceeee;color:#a13a3a;line-height:1.5;padding:10px;border-radius:6px;font-size:14px}.site-footer{text-align:center;color:#8190a4;font-size:12px;margin-top:18px}.only-print{display:none}@media(max-width:780px){.topbar{padding:12px 15px;height:auto}.brand h1{font-size:16px}.brand p{font-size:12px}.user-name{display:none}.main{padding:20px 12px}.intro{align-items:start;flex-direction:column}.intro h2{font-size:25px}.actions{justify-content:start}.stats{gap:7px}.stat{padding:11px;align-items:start}.stat strong{font-size:23px}.stat small{font-size:12px}.stat-icon{display:none}.toolbar{padding:12px}.search input{width:136px}.utility{width:100%;justify-content:space-between}.scroll{max-height:65dvh}.headcol{width:205px}table{min-width:1410px}.row-tools{padding-left:0}.row-num{min-width:22px}.modal-body,.modal-header,.modal-footer{padding:16px}.history-entry{align-items:flex-start;flex-wrap:wrap}.foot{font-size:12px}}@media print{body{background:white}.topbar,.actions,.stats,.toolbar,.foot,.site-footer,.row-tools,.add-cell,.toast{display:none!important}.main{padding:0;max-width:none}.intro{margin-bottom:10px}.panel{box-shadow:none;border:none}.scroll{overflow:visible;max-height:none;min-height:0}table{min-width:0;width:100%;font-size:10px;table-layout:fixed}.headcol{width:14%}.rowhead,thead th{position:static;box-shadow:none}.course{font-size:9px;padding:3px;background:white!important;color:black;border:1px solid #bbb}.row-title,.month-label{font-size:10px}.row-owner,.month-count{font-size:8px}tbody td{padding:3px}.rowhead{padding:5px!important}.row-num{display:none}.cards{min-height:30px}.intro p{display:none}@page{size:A3 landscape;margin:10mm}}
@@ -128,6 +128,93 @@ td.drop-invalid{outline:2px dashed #c6a0a0;outline-offset:-2px}
 .audience-preview .audience-tag{width:auto}
 @media(max-width:480px){.audience-rule{grid-template-columns:minmax(0,1fr) 90px auto;padding:6px;gap:4px}.audience-rule input,.audience-rule select{font-size:13px;padding:6px}.audience-rule .remove-rule{padding:5px}}
 @media print{.course.course-required,.course.course-elective,.course.course-mixed,.audience-tag{-webkit-print-color-adjust:exact;print-color-adjust:exact}.audience-tag{font-size:8px;padding:1px 2px}.course .audience-tags{margin-top:2px;gap:1px}}
+
+/* v1.7 — local, read-only display modes. All modes use the exact same course IDs. */
+#view-mode-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:9px 15px;border-bottom:1px solid var(--line);background:#fff;flex-shrink:0}
+.mode-switch{display:inline-flex;align-items:center;gap:3px;border:1px solid #d9e3f0;background:#f5f8fc;padding:3px;border-radius:9px}
+.mode-switch button{font-size:13px;border:0;background:transparent;color:#536780;border-radius:6px;padding:7px 12px;gap:5px}
+.mode-switch button[aria-pressed="true"]{background:#235fb3;color:white;box-shadow:0 2px 4px #183b6c22}
+.mode-switch button:hover:not([aria-pressed="true"]){background:#e5edf8}
+.mode-switch svg{width:15px;height:15px}
+#mode-hint{color:#61718a;font-size:12px;line-height:1.45}
+#count-options{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+#heat-toggle{font-size:12px;padding:6px 9px}
+#heat-toggle[aria-pressed="true"]{color:#225ca7;border-color:#a6c2e5;background:#ebf3ff}
+#count-summary{padding:8px 15px;background:#f8fbff;display:flex;align-items:center;gap:8px 18px;flex-wrap:wrap;border-bottom:1px solid var(--line);flex-shrink:0;font-size:12px;color:#60748e}
+.count-metric{display:flex;align-items:baseline;gap:5px;white-space:nowrap}
+.count-metric b{font-size:20px;font-weight:820;color:#193d6d;line-height:1.2;font-variant-numeric:tabular-nums}
+.count-metric .peak-value{font-size:15px}
+.count-scope{margin-left:auto;font-size:11px}
+#planner-panel.mode-count #calendar{min-width:1050px}
+#planner-panel.mode-count #calendar col.headcol{width:205px}
+#planner-panel.mode-compact #calendar{min-width:1250px}
+#planner-panel.mode-compact #calendar col.headcol{width:225px}
+.month-stat{display:flex;align-items:center;flex-direction:column;justify-content:center;width:100%;gap:2px;min-width:0;border:0;background:transparent;padding:0;border-radius:5px;color:inherit;font:inherit}
+.month-stat:hover{background:#e2ebf8}
+.month-stat .month-count{font-weight:700;font-variant-numeric:tabular-nums;margin-top:0}
+.month-stat .month-bar{display:flex;align-items:flex-end;width:22px;background:#e6edf7;border-radius:3px;height:34px;overflow:hidden;margin-top:3px}
+.month-stat .month-bar i{display:block;width:100%;background:#477fc8;border-radius:3px 3px 0 0}
+.month-stat.is-peak .month-count{color:#1556a7}
+.month-stat.is-peak .month-bar i{background:#194a91}
+#planner-panel.mode-count thead th{padding:9px 5px 8px}
+#planner-panel.mode-count tbody td:not(.rowhead){padding:3px;vertical-align:middle;min-height:0;height:44px;background:#fff}
+#planner-panel.mode-count .rowhead{padding:5px 8px!important;vertical-align:middle}
+#planner-panel.mode-count .row-title{font-size:13px;line-height:1.25}
+#planner-panel.mode-count .row-owner{font-size:11px;line-height:1.25;margin-top:2px}
+#planner-panel.mode-count .row-num{width:21px;height:21px;font-size:11px;flex-shrink:0}
+#planner-panel.mode-count .row-line{gap:6px;align-items:center}
+.heat-row-main{min-width:0;flex:1}
+.heat-row-total{padding:3px 5px;white-space:nowrap;border-radius:5px;background:#e8eff8;color:#31567f;font-size:11px;font-weight:750;font-variant-numeric:tabular-nums}
+.heat-number{width:100%;min-height:36px;padding:3px 2px;border:1px solid transparent;border-radius:6px;background:#f0f3f7;color:#536984;font-size:16px;font-weight:800;line-height:1.1;font-variant-numeric:tabular-nums}
+.heat-number:hover{outline:2px solid #5489c8;outline-offset:-2px;filter:brightness(.97)}
+.heat-number[data-level="0"]{background:#f1f4f8;color:#9ca9b9}
+.heat-number[data-level="1"]{background:#e0edff;color:#1b4c86}
+.heat-number[data-level="2"]{background:#b9d5fc;color:#194a88}
+.heat-number[data-level="3"]{background:#6da2ed;color:#102f58}
+.heat-number[data-level="4"]{background:#235fab;color:#fff}
+#planner-panel.heat-off .heat-number[data-level]{background:#fff;color:#27466c;border-color:#dbe4ee}
+#planner-panel.heat-off .heat-number[data-level="0"]{background:#f8fafc;color:#98a6b7}
+#heat-legend{display:inline-flex;align-items:center;gap:5px;flex-wrap:wrap;color:#536984;font-size:12px}
+.heat-key{display:inline-flex;align-items:center;gap:2px}
+.heat-key i{display:inline-block;width:15px;height:12px;border-radius:3px;border:1px solid #c8d7e9}
+.heat-key i:nth-child(1){background:#f1f4f8}.heat-key i:nth-child(2){background:#e0edff}.heat-key i:nth-child(3){background:#b9d5fc}.heat-key i:nth-child(4){background:#6da2ed}.heat-key i:nth-child(5){background:#235fab}
+#planner-panel.heat-off #heat-legend{display:none}
+#planner-panel.mode-compact tbody td:not(.rowhead){padding:4px;min-height:0}
+#planner-panel.mode-compact .rowhead{padding:7px 8px!important}
+#planner-panel.mode-compact .row-line{gap:5px}
+#planner-panel.mode-compact .row-title{font-size:14px;line-height:1.3}
+#planner-panel.mode-compact .row-tools{padding-left:0;margin-top:5px;gap:3px}
+#planner-panel.mode-compact .row-tools .mini{height:24px;padding:3px 5px;font-size:11px}
+#planner-panel.mode-compact .cards{min-height:0;gap:4px}
+#planner-panel.mode-compact .compact-course{border:1px solid #c9dcf4;border-left:3px solid #2f70c5;border-radius:6px;background:#edf5ff;overflow:hidden}
+#planner-panel.mode-compact .compact-course.course-required{background:#fff1ef;border-color:#ecc1bc;border-left-color:#cc5047}
+#planner-panel.mode-compact .compact-course.course-elective{background:#edf9f1;border-color:#b8dec7;border-left-color:#2d9462}
+#planner-panel.mode-compact .compact-course.course-mixed{background:#f7faff;border-color:#ccd9eb;border-left-color:#7189ab}
+#planner-panel.mode-compact .compact-course .course{padding:5px 5px 3px 5px;border:0;border-radius:0;background:transparent;color:inherit;font-size:13px;line-height:1.32;width:100%}
+#planner-panel.mode-compact .compact-course.course-required .course{color:#7b2a25}
+#planner-panel.mode-compact .compact-course.course-elective .course{color:#205d3d}
+#planner-panel.mode-compact .compact-course .course:hover{background:#ffffff95}
+.compact-course .note-mark{display:inline;font-size:10px;color:#64748b;margin-left:2px}
+.compact-audience{display:flex;align-items:center;justify-content:flex-start;flex-wrap:wrap;gap:2px;background:transparent;border:none;border-top:1px dashed #cbd7e5;border-radius:0;padding:2px 4px 3px;width:100%;line-height:1.15;white-space:normal}
+.compact-audience:hover{background:#fff}
+.summary-tag{display:inline-block;border-radius:4px;padding:2px 3px;font-size:10px;font-weight:750;white-space:nowrap}
+.summary-tag.type-required{background:#fbded9;color:#8f2f29}
+.summary-tag.type-elective{background:#d7f0df;color:#17663c}
+.summary-tag.type-pending{background:#e9edf2;color:#526273}
+.compact-more{font-size:10px;color:#597093;white-space:nowrap;margin-left:auto}
+#planner-panel.mode-compact .add-cell{height:20px;min-height:20px;border:1px dashed #bdcde2;padding:0;max-width:40px;margin:0 auto;background:transparent}
+#planner-panel.mode-compact .add-cell .icon{height:13px;width:13px}
+.detail-course-list{display:flex;flex-direction:column;gap:8px;max-height:56vh;overflow:auto}
+.detail-course{border:1px solid #dbe4ef;border-radius:8px;background:#fbfdff;padding:9px;display:flex;gap:9px;align-items:flex-start}
+.detail-course-main{min-width:0;flex:1}
+.detail-course strong{display:block;overflow-wrap:anywhere;font-size:15px}
+.detail-course .hint{overflow-wrap:anywhere}
+.detail-course .audience-tags{margin-top:5px;display:flex;gap:4px;flex-wrap:wrap}
+.detail-course .audience-tag{width:auto}
+.detail-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap}
+.detail-heading b{font-size:14px;color:var(--navy)}
+@media(max-width:780px){#view-mode-bar{padding:7px 10px}.mode-switch button{font-size:12px;padding:6px 8px}.mode-switch{max-width:100%}#count-summary{padding:7px 10px;gap:7px 12px}.count-scope{width:100%;margin:0}.count-metric b{font-size:17px}.count-metric .peak-value{font-size:13px}}
+@media print{#view-mode-bar{display:none!important}#planner-panel.mode-count #calendar,#planner-panel.mode-compact #calendar{min-width:0!important}#planner-panel.mode-count #calendar col.headcol,#planner-panel.mode-compact #calendar col.headcol{width:14%!important}#planner-panel.mode-count .heat-number{min-height:26px;font-size:12px;-webkit-print-color-adjust:exact;print-color-adjust:exact}#planner-panel.mode-count tbody td:not(.rowhead){height:auto}.summary-tag,.month-bar i{-webkit-print-color-adjust:exact;print-color-adjust:exact}.compact-audience{padding:1px;border:0}.compact-more{display:none}.heat-row-total{font-size:9px}.count-metric b{font-size:14px}#count-summary{padding:4px}}
 </style>
 </head>
 <body>
@@ -144,9 +231,11 @@ td.drop-invalid{outline:2px dashed #c6a0a0;outline-offset:-2px}
 <button id="grid-fit" type="button" aria-pressed="true" title="自動調整至畫面寬度">適應寬度</button>
 <button id="grid-density" type="button" aria-pressed="false" title="緊密列高可同時比較更多課程體系">緊密排列</button>
 </div><div class="utility"><div class="sync" aria-live="polite"><span id="sync-dot" class="dot"></span><span id="sync-text">正在載入</span></div><button id="refresh" title="立即同步" aria-label="立即同步"></button><button id="trash"></button><button id="history"></button><button id="export"></button><button id="print" title="列印" aria-label="列印"></button></div></div>
+<div id="view-mode-bar" aria-label="排程檢視模式"><div class="mode-switch" role="group" aria-label="選擇檢視模式"><button id="mode-count" type="button" aria-pressed="true">▦ 數量總覽</button><button id="mode-compact" type="button" aria-pressed="false">≡ 精簡排程</button><button id="mode-full" type="button" aria-pressed="false">▤ 完整排程</button></div><span id="mode-hint">每個格子顯示課程門數，點選可查明細。</span><div id="count-options"><button id="heat-toggle" type="button" aria-pressed="true">熱力色階：開</button></div></div>
+<div id="count-summary" aria-live="polite" hidden><span class="count-metric">課程總數 <b id="count-total">—</b> 門</span><span class="count-metric">平均每月 <b id="count-average">—</b> 門</span><span class="count-metric">最多月份 <b class="peak-value" id="count-peak">—</b></span><span class="count-metric">體系 <b id="count-systems">—</b> 個</span><span class="count-scope" id="count-scope"></span></div>
 <div class="scroll" id="table-scroll"><table id="calendar"><colgroup><col class="headcol"><col span="12"></colgroup><thead><tr id="month-head"></tr></thead><tbody id="rows"></tbody></table><div id="empty" class="empty"></div></div>
-<div class="foot"><div class="legend"><span class="audience-legend"><span class="swatch"></span> 未分類</span><span class="audience-legend"><span class="swatch-required"></span> 必修</span><span class="audience-legend"><span class="swatch-elective"></span> 選修</span> <span>・點擊新增／編輯；拖曳課程至同一體系其他月份，即時同步。</span></div><span><span id="mode-info">本機模式 · 每次變更保留版本</span></span></div></section>
-<div class="site-footer">年度課程安排協作表 v1.6　｜　必修／選修・對象標示・拖曳排課・資料清理</div></main>
+<div class="foot"><div class="legend" id="schedule-legend"><span class="audience-legend"><span class="swatch"></span> 未分類</span><span class="audience-legend"><span class="swatch-required"></span> 必修</span><span class="audience-legend"><span class="swatch-elective"></span> 選修</span> <span>・點擊新增／編輯；拖曳課程至同一體系其他月份，即時同步。</span></div><div class="legend" id="count-legend" hidden><span id="heat-legend">熱力：少 <span class="heat-key"><i></i><i></i><i></i><i></i><i></i></span> 多</span><span>・每門課只計算一次，點數字查看課程。</span></div><span><span id="mode-info">本機模式 · 每次變更保留版本</span></span></div></section>
+<div class="site-footer">年度課程安排協作表 v1.7　｜　數量熱力總覽・精簡／完整排程・即時協作</div></main>
 <dialog id="dialog"><form id="modal-form"><div class="modal-header"><h3 id="modal-title"></h3><button type="button" class="close" data-close aria-label="關閉">×</button></div><div class="modal-body" id="modal-body"></div><div class="modal-footer" id="modal-footer"></div></form></dialog><div class="toast" id="toast" hidden role="status"></div>
 <script>
 'use strict';
@@ -159,6 +248,9 @@ for(const [id,i] of Object.entries({'logo':'calendar','stat-row':'list','stat-co
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const localNow=new Date(new Date().toLocaleString('en-US',{timeZone:'Asia/Taipei'}));
 let year=localNow.getFullYear()+(localNow.getMonth()===11?1:0), records=[], loaded=false, reqSeq=0, appliedSeq=0, saving=false, modal=null, toastTimer, historyBusy=false, viewGeneration=0, dragState=null;
+const MODE_PREF='AnnualTrainingPlanner_v1_7_modes';
+let scheduleMode='count',heatEnabled=true;
+try{const p=JSON.parse(localStorage.getItem(MODE_PREF)||'null');if(p){if(['count','compact','full'].includes(p.mode))scheduleMode=p.mode;if(typeof p.heat==='boolean')heatEnabled=p.heat}}catch{}
 const sortRows=()=>records.filter(r=>r.kind==='row'&&!r.archived).sort((a,b)=>a.sort_key-b.sort_key||a.entity_id.localeCompare(b.entity_id));
 const activeCourses=()=>{const ids=new Set(sortRows().map(r=>r.entity_id));return records.filter(r=>r.kind==='course'&&!r.archived&&ids.has(r.row_id)).sort((a,b)=>a.sort_key-b.sort_key||a.entity_id.localeCompare(b.entity_id));};
 const getRec=id=>records.find(r=>r.entity_id===id);
@@ -382,16 +474,125 @@ async function api(path,body){
 }
 async function refresh({quiet=false}={}){const seq=++reqSeq, y=year, epoch=modeEpoch;if(accessMode==='login'){sync('','尚未解鎖');render('輸入共用密碼即可進入。');return}if(!quiet)sync('','正在同步…');try{const data=await api('/api/state?year='+y);if(y!==year||epoch!==modeEpoch||seq<appliedSeq)return;appliedSeq=seq;records=data.records;viewGeneration=data.generation;loaded=true;const name=data.user.name;$('user-name').textContent=name;$('avatar').textContent=Array.from(name)[0]||'協';sync('good',cloud?'雲端已同步':'已載入本機資料');$('mode-info').textContent=cloud?'Firebase 雲端協作・輸入自動儲存':'本機模式 · 只有本機瀏覽器可見';render()}catch(e){if(y!==year||epoch!==modeEpoch||seq<appliedSeq)return;sync('bad',loaded?'讀取失敗｜保留已載入資料':'尚未載入');if(!loaded)render(e.message);if(!quiet)showToast(e.message,true)}}
 function setYear(y){if(y<2000||y>2100||saving||dragState||$('dialog').open)return;year=y;records=[];loaded=false;viewGeneration=0;$('search').value='';$('owner-filter').value='';$('year-title').textContent=y;$('year-select').value=y;render();refresh();startLive()}
-function render(msg=''){if(dragState)return;const gridScroll=$('table-scroll'),oldTop=gridScroll.scrollTop,oldLeft=gridScroll.scrollLeft;const rows=sortRows(), courses=activeCourses(), filter=$('owner-filter').value, q=$('search').value.trim().toLowerCase();$('year-title').textContent=year;$('row-count').textContent=loaded?rows.length:'—';$('course-count').textContent=loaded?courses.length:'—';$('month-count').textContent=loaded?new Set(courses.map(x=>x.month)).size+' / 12':'—';updateOverviewStats(rows,courses);
-const owners=[...new Set(rows.map(r=>r.owner).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-Hant'));$('owner-filter').innerHTML='<option value="">全部負責人</option>'+owners.map(o=>'<option value="'+esc(o)+'">'+esc(o)+'</option>').join('');if(owners.includes(filter))$('owner-filter').value=filter;
-const vis=rows.filter(r=>(!$('owner-filter').value||r.owner===$('owner-filter').value)&&(!q||[r.title,r.owner,...courses.filter(c=>c.row_id===r.entity_id).flatMap(c=>[c.title,c.note,requirementsText(c)])].join(' ').toLowerCase().includes(q)));
-$('month-head').innerHTML='<th scope="col">課程體系 / 負責人</th>'+Array.from({length:12},(_,i)=>'<th scope="col" class="quarter-'+(Math.floor(i/3)+1)+'"><span class="month-label">'+(i+1)+' 月</span><span class="month-count">'+courses.filter(c=>c.month===i+1).length+' 門</span></th>').join('');
-$('calendar').hidden=!vis.length;$('empty').hidden=!!vis.length;
-if(!vis.length){let title=loaded?(rows.length?'找不到符合的體系':'開始規劃年度課程'):'正在載入年度資料';let desc=loaded?(rows.length?'請調整搜尋或負責人篩選條件。':'先新增一個課程體系，再逐月填入課程。<br>同月份可以安排多門課程；輸入後立即自動同步。'):(msg?esc(msg):'正在讀取資料，請稍候。');if(msg&&!loaded)title=accessMode==='login'?'年度課程安排協作表':'暫時無法載入';
-$('empty').innerHTML='<div class="empty-icon">'+icon('calendar')+'</div><h3>'+title+'</h3><p>'+desc+'</p>'+(loaded&&!rows.length?'<button class="primary" data-act="add-row">'+icon('plus')+'新增第一個課程體系</button>':accessMode==='login'?'<button class="primary" data-act="login">輸入開啟密碼</button>':'');return}
-$('rows').innerHTML=vis.map(r=>{const idx=rows.findIndex(x=>x.entity_id===r.entity_id);return '<tr><td class="rowhead"><div class="row-line"><span class="row-num">'+(idx+1)+'</span><div><div class="row-title">'+esc(r.title)+'</div><div class="row-owner">'+esc(r.owner||'未指定負責人')+'</div></div></div><div class="row-tools"><button class="mini" title="整列上移" aria-label="整列上移" data-act="up" data-id="'+r.entity_id+'" '+(idx===0?'disabled':'')+'>'+icon('up')+'</button><button class="mini" title="整列下移" aria-label="整列下移" data-act="down" data-id="'+r.entity_id+'" '+(idx===rows.length-1?'disabled':'')+'>'+icon('down')+'</button><button class="mini" data-act="edit-row" data-id="'+r.entity_id+'">'+icon('edit')+'編輯</button><button class="mini" title="刪除整列（移至資源回收桶）" data-act="archive" data-id="'+r.entity_id+'">'+icon('archive')+'刪除</button></div></td>'+Array.from({length:12},(_,i)=>'<td data-drop-row="'+r.entity_id+'" data-drop-month="'+(i+1)+'"><div class="cards">'+courses.filter(c=>c.row_id===r.entity_id&&c.month===i+1).map(c=>'<button class="course'+requirementClass(c)+'" draggable="true" data-act="edit-course" data-id="'+c.entity_id+'" title="'+esc([c.title,c.note,requirementsText(c)].filter(Boolean).join('｜'))+'">'+esc(c.title)+requirementTags(c)+(c.note?'<small>有備註</small>':'')+'</button>').join('')+'<button class="add-cell" data-act="add-course" data-id="'+r.entity_id+'" data-month="'+(i+1)+'">'+icon('plus')+'新增課程</button></div></td>').join('')+'</tr>'}).join('');
-gridScroll.scrollLeft=oldLeft;gridScroll.scrollTop=oldTop;
+// Render-only view helpers. No call here creates, edits, archives or replaces a Firebase record.
+function persistMode(){try{localStorage.setItem(MODE_PREF,JSON.stringify({mode:scheduleMode,heat:heatEnabled}))}catch{}}
+function applyModeUI(){
+ const panel=$('planner-panel');
+ for(const mode of ['count','compact','full']){
+  panel.classList.toggle('mode-'+mode,scheduleMode===mode);
+  $('mode-'+mode).setAttribute('aria-pressed',String(scheduleMode===mode));
+ }
+ panel.classList.toggle('heat-off',!heatEnabled);
+ $('count-options').hidden=scheduleMode!=='count';
+ $('count-summary').hidden=scheduleMode!=='count';
+ $('count-legend').hidden=scheduleMode!=='count';
+ $('schedule-legend').hidden=scheduleMode==='count';
+ $('grid-density').hidden=scheduleMode==='count';
+ $('heat-toggle').setAttribute('aria-pressed',String(heatEnabled));
+ $('heat-toggle').textContent='熱力色階：'+(heatEnabled?'開':'關');
+ $('mode-hint').textContent={count:'每格門數・月份合計・點數字查看課程',compact:'保留課名、拖曳與對象摘要；點摘要查看完整對象',full:'完整顯示所有適用對象與修課類型'}[scheduleMode];
 }
+function setScheduleMode(mode){
+ if(!['count','compact','full'].includes(mode)||mode===scheduleMode||dragState||$('dialog').open)return;
+ scheduleMode=mode;persistMode();applyModeUI();render();
+ $('table-scroll').scrollTop=0;
+ updateGridView({resetHorizontal:gridFit});
+}
+function matchingRows(rows,courses,owner,q){
+ const byRow=new Map(rows.map(r=>[r.entity_id,[]]));
+ for(const c of courses)if(byRow.has(c.row_id))byRow.get(c.row_id).push(c);
+ return rows.filter(r=>(!owner||r.owner===owner)&&(!q||[r.title,r.owner,...byRow.get(r.entity_id).flatMap(c=>[c.title,c.note,requirementsText(c)])].join(' ').toLowerCase().includes(q)));
+}
+function buildCountModel(rows,courses){
+ const cells=new Map(rows.map(r=>[r.entity_id,Array.from({length:12},()=>[])])),totals=Array(12).fill(0),visible=[],seen=new Set();
+ for(const c of courses){
+  const row=cells.get(c.row_id);
+  if(!row||c.archived||!Number.isInteger(c.month)||c.month<1||c.month>12||seen.has(c.entity_id))continue;
+  seen.add(c.entity_id);row[c.month-1].push(c);totals[c.month-1]++;visible.push(c);
+ }
+ const maxMonth=Math.max(0,...totals),peak=maxMonth?totals.flatMap((n,i)=>n===maxMonth?[i+1]:[]):[];
+ let maxCell=0;for(const row of cells.values())for(const cell of row)maxCell=Math.max(maxCell,cell.length);
+ return {cells,totals,visible,total:visible.length,maxCell,maxMonth,peak,average:visible.length/12,systems:rows.length};
+}
+function heatLevel(n,max){return n===0?0:Math.min(4,Math.max(1,Math.ceil(n*4/Math.max(4,max))))}
+function renderCountSummary(model,filtered){
+ const value=x=>loaded?String(x):'—';
+ $('count-total').textContent=value(model.total);
+ $('count-average').textContent=value(model.average.toFixed(1));
+ $('count-peak').textContent=value(model.peak.length?model.peak.map(x=>x+'月').join('、')+'（'+model.maxMonth+' 門）':'—');
+ $('count-systems').textContent=value(model.systems);
+ $('count-scope').textContent=filtered?'篩選後・計入符合條件體系的全部課程':'全年度・未封存課程';
+}
+function renderMonthHead(model){
+ return '<th scope="col">課程體系 / 負責人'+(scheduleMode==='count'?'<span class="month-count">全年 '+model.total+' 門</span>':'')+'</th>'+model.totals.map((n,i)=>{
+  const month=i+1,percentage=model.maxMonth?Math.round(n/model.maxMonth*100):0;
+  return '<th scope="col" class="quarter-'+(Math.floor(i/3)+1)+'"><button class="month-stat'+(n>0&&n===model.maxMonth?' is-peak':'')+'" type="button" data-act="month-detail" data-month="'+month+'" title="'+month+' 月 '+n+' 門，點擊查看清單"><span class="month-label">'+month+' 月</span><span class="month-count">'+n+' 門</span>'+(scheduleMode==='count'?'<span class="month-bar" aria-hidden="true"><i style="height:'+percentage+'%"></i></span>':'')+'</button></th>';
+ }).join('');
+}
+function rowTools(r,idx,rows){
+ return '<div class="row-tools"><button class="mini" title="整列上移" aria-label="整列上移" data-act="up" data-id="'+r.entity_id+'" '+(idx===0?'disabled':'')+'>'+icon('up')+'</button><button class="mini" title="整列下移" aria-label="整列下移" data-act="down" data-id="'+r.entity_id+'" '+(idx===rows.length-1?'disabled':'')+'>'+icon('down')+'</button><button class="mini" data-act="edit-row" data-id="'+r.entity_id+'">'+icon('edit')+'編輯</button><button class="mini" title="刪除整列（移至資源回收桶）" data-act="archive" data-id="'+r.entity_id+'">'+icon('archive')+'刪除</button></div>';
+}
+function renderRowHead(r,idx,rows,cellList){
+ const heading='<div class="row-line"><span class="row-num">'+(idx+1)+'</span><div class="heat-row-main"><div class="row-title">'+esc(r.title)+'</div><div class="row-owner">'+esc(r.owner||'未指定負責人')+'</div></div>';
+ return '<td class="rowhead">'+heading+(scheduleMode==='count'?'<span class="heat-row-total" title="此體系全年課程">'+cellList.reduce((n,c)=>n+c.length,0)+' 門</span></div>':'</div>'+rowTools(r,idx,rows))+'</td>';
+}
+function audienceSummary(c){
+ const groups={required:0,elective:0,pending:0};
+ for(const r of courseRequirements(c)){const t=requirementType(r.type);groups[t]++}
+ return ['required','elective','pending'].filter(t=>groups[t]).map(t=>'<span class="summary-tag type-'+t+'">'+(t==='pending'?'待選':requirementLabel(t))+' '+groups[t]+'組</span>').join('');
+}
+function renderCourseCard(c,compact){
+ const cls=requirementClass(c),tip=esc([c.title,c.note,requirementsText(c)].filter(Boolean).join('｜')),name=esc(c.title);
+ const common=' draggable="true" data-act="edit-course" data-id="'+c.entity_id+'" title="'+tip+'"';
+ if(!compact)return '<button class="course'+cls+'"'+common+'>'+name+requirementTags(c)+(c.note?'<small>有備註</small>':'')+'</button>';
+ const summary=audienceSummary(c);
+ return '<div class="compact-course'+cls+'"><button class="course"'+common+'>'+name+(c.note?'<span class="note-mark" title="有備註"> · 備</span>':'')+'</button>'+(summary?'<button type="button" class="compact-audience" data-act="audience-detail" data-id="'+c.entity_id+'" title="'+esc(requirementsText(c))+'" aria-label="查看 '+name+' 完整適用對象">'+summary+'<span class="compact-more">詳</span></button>':'')+'</div>';
+}
+function renderScheduleCell(r,month,cell,model){
+ if(scheduleMode==='count'){
+  return '<td><button type="button" class="heat-number" data-level="'+heatLevel(cell.length,model.maxCell)+'" data-act="cell-detail" data-id="'+r.entity_id+'" data-month="'+month+'" aria-label="'+esc(r.title)+' '+month+' 月 '+cell.length+' 門課程" title="'+esc(r.title)+'｜'+month+' 月 '+cell.length+' 門">'+cell.length+'</button></td>';
+ }
+ const compact=scheduleMode==='compact';
+ return '<td data-drop-row="'+r.entity_id+'" data-drop-month="'+month+'"><div class="cards">'+cell.map(c=>renderCourseCard(c,compact)).join('')+'<button class="add-cell" data-act="add-course" data-id="'+r.entity_id+'" data-month="'+month+'" aria-label="新增 '+esc(r.title)+' '+month+' 月課程" title="新增課程">'+icon('plus')+(compact?'':'新增課程')+'</button></div></td>';
+}
+function render(msg=''){
+ if(dragState)return;
+ const gridScroll=$('table-scroll'),oldTop=gridScroll.scrollTop,oldLeft=gridScroll.scrollLeft;
+ const rows=sortRows(),courses=activeCourses(),filter=$('owner-filter').value,q=$('search').value.trim().toLowerCase();
+ $('year-title').textContent=year;$('row-count').textContent=loaded?rows.length:'—';$('course-count').textContent=loaded?courses.length:'—';$('month-count').textContent=loaded?new Set(courses.map(x=>x.month)).size+' / 12':'—';updateOverviewStats(rows,courses);
+ const owners=[...new Set(rows.map(r=>r.owner).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-Hant'));
+ $('owner-filter').innerHTML='<option value="">全部負責人</option>'+owners.map(o=>'<option value="'+esc(o)+'">'+esc(o)+'</option>').join('');
+ if(owners.includes(filter))$('owner-filter').value=filter;
+ const owner=$('owner-filter').value,vis=matchingRows(rows,courses,owner,q),model=buildCountModel(vis,courses);
+ applyModeUI();renderCountSummary(model,!!(owner||q));
+ $('month-head').innerHTML=renderMonthHead(model);
+ $('calendar').hidden=!vis.length;$('empty').hidden=!!vis.length;
+ if(!vis.length){let title=loaded?(rows.length?'找不到符合的體系':'開始規劃年度課程'):'正在載入年度資料';let desc=loaded?(rows.length?'請調整搜尋或負責人篩選條件。':'先新增一個課程體系，再逐月填入課程。<br>同月份可以安排多門課程；輸入後立即自動同步。'):(msg?esc(msg):'正在讀取資料，請稍候。');if(msg&&!loaded)title=accessMode==='login'?'年度課程安排協作表':'暫時無法載入';
+  $('rows').innerHTML='';$('empty').innerHTML='<div class="empty-icon">'+icon('calendar')+'</div><h3>'+title+'</h3><p>'+desc+'</p>'+(loaded&&!rows.length?'<button class="primary" data-act="add-row">'+icon('plus')+'新增第一個課程體系</button>':accessMode==='login'?'<button class="primary" data-act="login">輸入開啟密碼</button>':'');return
+ }
+ const rowIndex=new Map(rows.map((r,i)=>[r.entity_id,i]));
+ $('rows').innerHTML=vis.map(r=>{const cells=model.cells.get(r.entity_id);return '<tr>'+renderRowHead(r,rowIndex.get(r.entity_id),rows,cells)+cells.map((cell,i)=>renderScheduleCell(r,i+1,cell,model)).join('')+'</tr>'}).join('');
+ gridScroll.scrollLeft=oldLeft;gridScroll.scrollTop=oldTop;
+}
+function detailCourseHTML(c,row,showRow){
+ return '<div class="detail-course"><div class="detail-course-main"><strong>'+esc(c.title)+'</strong>'+(showRow?'<p class="hint">'+esc(row?.title||'')+'</p>':'')+(requirementTags(c)||'<p class="hint">未設定修課類型／適用對象</p>')+(c.note?'<p class="hint">備註：'+esc(c.note)+'</p>':'')+'</div><button class="mini" type="button" data-act="edit-course" data-id="'+c.entity_id+'">'+icon('edit')+'編輯</button></div>';
+}
+function openCountDetail(month,rowId=null){
+ if(!loaded||!Number.isInteger(month)||month<1||month>12||saving||dragState)return;
+ const rows=sortRows(),courses=activeCourses(),vis=matchingRows(rows,courses,$('owner-filter').value,$('search').value.trim().toLowerCase());
+ const row=rowId?vis.find(r=>r.entity_id===rowId):null;if(rowId&&!row)return;
+ const model=buildCountModel(row?[row]:vis,courses),items=model.visible.filter(c=>c.month===month);
+ modal={type:'count-detail'};
+ const groups=(row?[row]:vis).map(r=>{const cs=model.cells.get(r.entity_id)[month-1];return cs.length?'<div class="detail-heading"><b>'+esc(r.title)+'</b><span class="pill">'+cs.length+' 門</span></div>'+cs.map(c=>detailCourseHTML(c,r,false)).join(''):''}).join('');
+ setDialog(year+' 年 '+month+' 月'+(row?'｜'+row.title:'｜課程清單'),'<p class="hint">共 '+items.length+' 門課程（每門課無論幾組對象，只計一次）。'+(!row&&($('owner-filter').value||$('search').value.trim())?' 目前顯示篩選後體系。':'')+'</p><div class="detail-course-list">'+(groups||'<p class="hint">本月份尚未安排課程。</p>')+'</div>',(row?'<button type="button" class="primary" data-act="add-course" data-id="'+row.entity_id+'" data-month="'+month+'">'+icon('plus')+'新增課程</button>':'')+'<button type="button" data-close>關閉</button>',true);
+}
+function openAudienceDetail(id){
+ const c=getRec(id),row=c&&getRec(c.row_id);
+ if(!c||c.kind!=='course'||c.archived||!row||row.archived||saving||dragState)return;
+ modal={type:'audience-detail'};
+ setDialog('適用對象｜'+c.title,'<p class="hint">'+esc(row.title)+'・'+c.month+' 月</p>'+detailCourseHTML(c,row,false),'<button type="button" data-close>關閉</button>',true);
+}
+
 function setDialog(title,body,footer,wide=false){$('modal-title').textContent=title;$('modal-body').innerHTML=body;$('modal-footer').innerHTML=footer;$('dialog').classList.toggle('wide',wide);if(!$('dialog').open)$('dialog').showModal()}
 const cancel='<button type="button" data-close>取消</button>',save='<button type="submit" class="primary">儲存</button>';
 function editorFooter(){return '<span id="auto-status" style="flex:1;color:#64748b;font-size:13px;line-height:1.5">輸入後自動儲存</span><button type="button" id="auto-retry" hidden>重試同步</button><button type="button" data-auto-close class="primary">完成</button>'}
@@ -525,7 +726,7 @@ function openArchive(r){modal={type:'archive',record:r,generation:viewGeneration
 async function saveChange(b,close=true){if(saving)return false;saving=true;const buttons=[...document.querySelectorAll('#dialog button')];buttons.forEach(x=>x.disabled=true);try{const fingerprint=JSON.stringify(b);if(modal&&modal.fingerprint!==fingerprint){modal.fingerprint=fingerprint;modal.requestID=newID()}await api('/api/change',{...b,year,request_id:modal?.requestID||newID()});if(close&&$('dialog').open)$('dialog').close();showToast(b.op==='move'?'整列已移動':b.op==='move-course'?'課程已移至 '+b.month+' 月，已同步':b.op==='archive'?'已移至資源回收桶，可還原':b.op==='restore'?'已還原為新版本':(cloud?'已儲存並同步':'已儲存到本機'));await refresh({quiet:true});return true}catch(e){showToast(e.message,true);if($('dialog').open){document.querySelector('#modal-body .error-text')?.remove();const el=document.createElement('div');el.className='error-text';el.textContent=e.message;$('modal-body').prepend(el)}await refresh({quiet:true});return false}finally{saving=false;buttons.forEach(x=>x.disabled=false)}}
 $('modal-form').addEventListener('submit',e=>{e.preventDefault();if(!modal)return;if(modal.auto){flushAuto(modal);return}const r=modal.record;if(modal.type==='row'){saveChange({op:r?'edit':'create',kind:'row',id:r?.entity_id,revision:r?.revision,title:$('title-input').value,owner:$('owner-input').value})}else if(modal.type==='course'){saveChange({op:r?'edit':'create',kind:'course',id:r?.entity_id,revision:r?.revision,row_id:modal.row.entity_id,month:Number($('month-input').value),title:$('title-input').value,note:$('note-input').value,requirements:readAudienceRules()})}else if(modal.type==='archive'){saveChange({op:'archive',id:r.entity_id,revision:r.revision,generation:modal.generation})}else if(modal.type==='restore'){saveChange({op:'restore',id:r.entity_id,revision:r.revision,target_revision:modal.target.revision,generation:modal.generation})}});
 async function openHistory(){if(accessMode==='login'){openSettings();return}if(historyBusy)return;historyBusy=true;modal={type:'history'};setDialog('修改紀錄與還原','<p class="hint">每次新增、修改、排序或刪除會保留版本，直到手動永久刪除或精簡歷史。還原會新增版本。</p><p>載入紀錄中…</p>','<button type="button" data-close>關閉</button>',true);try{await refresh({quiet:true});const d=await api('/api/history?year='+year);if(modal?.type!=='history'||!$('dialog').open)return;const map={create:'新增',edit:'編輯',move:'整列移動','move-course':'移動月份',archive:'刪除',restore:'還原'};window.historyEvents=d.events;window.historyGeneration=d.generation;$('modal-body').innerHTML='<p class="hint">尚未清理的歷史變更。點選任何未刪除的版本可還原內容；回收桶內項目可從回收桶還原。整列排序使用左側上移／下移。</p><div class="history-list">'+(d.events.length?d.events.map((e,i)=>{const cur=getRec(e.entity_id),canRestore=cur&&cur.revision!==e.revision&&!e.archived;return '<div class="history-entry"><span class="pill '+(e.archived?'archive':'')+'">'+(map[e.action]||e.action)+'</span><div style="flex:1;min-width:150px"><strong>'+esc(e.title)+'</strong>'+(requirementsText(e)?'<small>'+esc(requirementsText(e))+'</small>':'')+'<small>'+esc(e.kind==='row'?'課程體系':(getRec(e.row_id)?.title||'課程')+' · '+e.month+' 月')+' · 版本 '+e.revision+' · '+esc(e.actor_name)+' · '+esc(new Date(e.updated_at).toLocaleString('zh-TW',{timeZone:'Asia/Taipei',hour12:false}))+'</small></div>'+(canRestore?'<button class="mini" type="button" data-act="restore" data-event="'+i+'">還原此版本</button>':(cur?.revision===e.revision?'<span class="pill">目前版本</span>':''))+'</div>'}).join(''):'<p class="hint">目前尚無修改紀錄。</p>')+'</div>'}catch(e){$('modal-body').textContent=e.message}finally{historyBusy=false}}
-document.addEventListener('click',e=>{const b=e.target.closest('[data-act],[data-close],[data-auto-close]');if(!b||b.disabled)return;if(b.hasAttribute('data-auto-close')||(b.hasAttribute('data-close')&&modal?.auto)){requestEditorClose(modal);return}if(saving)return;if(b.hasAttribute('data-close')){$('dialog').close();return}const act=b.dataset.act,r=getRec(b.dataset.id);if(act==='login')openSettings();else if(act==='add-row')openRow();else if(act==='edit-row'&&r)openRow(r);else if(act==='add-course'&&r)openCourse(null,r,Number(b.dataset.month));else if(act==='edit-course'&&r)openCourse(r,getRec(r.row_id),r.month);else if(act==='archive'&&r){if(modal?.auto&&(fingerprint(editorPayload(modal))!==modal.last||modal.attempt||modal.conflict)){showToast('請先完成自動同步，再刪除課程。',true);return}if(modal?.auto&&(modal.generation!==viewGeneration||modal.record?.revision!==r.revision)){showToast('資料已由其他人更新，請重新開啟後確認刪除。',true);return}openArchive(r);}else if((act==='up'||act==='down')&&r){const rows=sortRows(),i=rows.findIndex(x=>x.entity_id===r.entity_id),other=rows[i+(act==='up'?-1:1)];if(other)saveChange({op:'move',id:r.entity_id,revision:r.revision,other_id:other.entity_id,other_revision:other.revision},false)}else if(act==='restore'){const target=window.historyEvents?.[Number(b.dataset.event)],cur=target&&getRec(target.entity_id);if(!target||!cur)return;modal={type:'restore',record:cur,target,generation:window.historyGeneration};setDialog('確認還原歷史版本','<p>將「<strong>'+esc(target.title)+'</strong>」還原至版本 '+target.revision+' 的內容？</p><p class="hint">目前內容仍會保留在歷史紀錄；課程體系排序維持現狀。</p>',cancel+'<button type="submit" class="primary">確認還原</button>')}})
+document.addEventListener('click',e=>{const b=e.target.closest('[data-act],[data-close],[data-auto-close]');if(!b||b.disabled)return;if(b.hasAttribute('data-auto-close')||(b.hasAttribute('data-close')&&modal?.auto)){requestEditorClose(modal);return}if(saving)return;if(b.hasAttribute('data-close')){$('dialog').close();return}const act=b.dataset.act,r=getRec(b.dataset.id);if(act==='login')openSettings();else if(act==='month-detail')openCountDetail(Number(b.dataset.month));else if(act==='cell-detail'&&r)openCountDetail(Number(b.dataset.month),r.entity_id);else if(act==='audience-detail'&&r)openAudienceDetail(r.entity_id);else if(act==='add-row')openRow();else if(act==='edit-row'&&r)openRow(r);else if(act==='add-course'&&r)openCourse(null,r,Number(b.dataset.month));else if(act==='edit-course'&&r)openCourse(r,getRec(r.row_id),r.month);else if(act==='archive'&&r){if(modal?.auto&&(fingerprint(editorPayload(modal))!==modal.last||modal.attempt||modal.conflict)){showToast('請先完成自動同步，再刪除課程。',true);return}if(modal?.auto&&(modal.generation!==viewGeneration||modal.record?.revision!==r.revision)){showToast('資料已由其他人更新，請重新開啟後確認刪除。',true);return}openArchive(r);}else if((act==='up'||act==='down')&&r){const rows=sortRows(),i=rows.findIndex(x=>x.entity_id===r.entity_id),other=rows[i+(act==='up'?-1:1)];if(other)saveChange({op:'move',id:r.entity_id,revision:r.revision,other_id:other.entity_id,other_revision:other.revision},false)}else if(act==='restore'){const target=window.historyEvents?.[Number(b.dataset.event)],cur=target&&getRec(target.entity_id);if(!target||!cur)return;modal={type:'restore',record:cur,target,generation:window.historyGeneration};setDialog('確認還原歷史版本','<p>將「<strong>'+esc(target.title)+'</strong>」還原至版本 '+target.revision+' 的內容？</p><p class="hint">目前內容仍會保留在歷史紀錄；課程體系排序維持現狀。</p>',cancel+'<button type="submit" class="primary">確認還原</button>')}})
 $('add-row').onclick=()=>accessMode==='login'?openSettings():loaded?openRow():showToast('資料尚未載入，請稍候。',true);
 $('history').onclick=openHistory;$('refresh').onclick=()=>refresh();$('print').onclick=()=>window.print();$('search').oninput=()=>render();$('owner-filter').onchange=()=>render();
 for(let y=2000;y<=2100;y++)$('year-select').add(new Option(y+' 年',y));$('year-select').value=year;$('year-select').onchange=e=>setYear(Number(e.target.value));$('prev-year').onclick=()=>setYear(year-1);$('next-year').onclick=()=>setYear(year+1);
@@ -559,13 +760,13 @@ function openSettings(){
  }
  setDialog('協作設定','<div style="padding:12px;border-radius:8px;background:#edf5ff;color:#214e87;font-size:14px;line-height:1.65"><b>'+(cloud?'Firebase 雲端協作':'本機離線模式')+'</b><br>所有知道共用開啟密碼的人都可以編輯全部體系。不需要帳號。</div><label>編輯者顯示名稱（選填）<input id="editor-name" maxlength="100" value="'+esc(editorName)+'"></label><p class="hint">名稱僅為方便辨別編輯紀錄，不是經過身分認證。</p><button type="button" id="save-name">更新顯示名稱</button>'+
  '<button type="button" id="switch-storage">'+(cloud?'切換本機模式（不會同步）':'回到 Firebase 協作模式')+'</button><button type="button" id="relock">重新鎖定</button>'+
- '<details><summary style="cursor:pointer;font-weight:700">資料庫與安全說明</summary><p class="hint">本版使用 Training 專案內獨立節點 <b>annualCoursePlanner_v1_3/years</b>，不讀寫其他系統。輸入後會即時自動儲存，資料以 AES-GCM 密文存於 Firebase 並有一般同步檢查點。清理前的額外本機備份可選擇保留；第一次永久刪除或精簡歷史後，舊版需重整為支援清理的版本；建議所有協作者使用最新 v1.6，以看見修課類型和適用對象。共用四位數密碼僅可防一般誤入；Firebase 根規則若仍公開，任何人可能直接刪改資料，此密碼與加密不等於真正伺服器權限，勿存放機密或敏感個資。需要真正存取控制時須另加伺服器端認證。</p></details>','<button type="button" data-close>關閉</button>');
+ '<details><summary style="cursor:pointer;font-weight:700">資料庫與安全說明</summary><p class="hint">本版使用 Training 專案內獨立節點 <b>annualCoursePlanner_v1_3/years</b>，不讀寫其他系統。輸入後會即時自動儲存，資料以 AES-GCM 密文存於 Firebase 並有一般同步檢查點。清理前的額外本機備份可選擇保留；第一次永久刪除或精簡歷史後，舊版需重整為支援清理的版本；建議所有協作者使用最新 v1.7，以看見修課類型和適用對象。共用四位數密碼僅可防一般誤入；Firebase 根規則若仍公開，任何人可能直接刪改資料，此密碼與加密不等於真正伺服器權限，勿存放機密或敏感個資。需要真正存取控制時須另加伺服器端認證。</p></details>','<button type="button" data-close>關閉</button>');
  $('save-name').onclick=()=>{editorName=trim($('editor-name').value,100)||'協作者 '+editorID.slice(0,4).toUpperCase();try{localStorage.setItem('AnnualTrainingPlanner_v1_3_name',editorName)}catch{}$('user-name').textContent=editorName;showToast('顯示名稱已更新')};
  $('switch-storage').onclick=()=>{if(cloud){if(!confirm('本機模式的資料不會上傳 Firebase。要切換嗎？'))return;setLocal()}else setCloud();$('dialog').close();switchMode()};
  $('relock').onclick=()=>{setLogin();$('dialog').close();switchMode();openSettings()};
 }
 $('share').onclick=openSettings;
-function downloadBackup(snap,label='完整歷史備份',backupYear=year){const a=document.createElement('a'),data={format:'AnnualTrainingPlannerBackup',version:1,year:backupYear,snapshot:snap,savedAt:new Date().toISOString()};a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=backupYear+'年度課程計畫_'+label+'_v1.6.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
+function downloadBackup(snap,label='完整歷史備份',backupYear=year){const a=document.createElement('a'),data={format:'AnnualTrainingPlannerBackup',version:1,year:backupYear,snapshot:snap,savedAt:new Date().toISOString()};a.href=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));a.download=backupYear+'年度課程計畫_'+label+'_v1.7.json';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)}
 function openBackup(){if(saving)return;if(accessMode==='login'){openSettings();return}modal={type:'backup'};setDialog('年度備份與匯入','<p class="hint">備份包含選定年度的所有體系、課程、排序、封存及尚未清理的歷史。可在空白年度匯入，以避免覆寫任何既有資料。</p><button type="button" id="backup-download">下載 '+year+' 年度完整備份（JSON）</button>'+(cloud?'<button type="button" id="cp-download">下載本機最後一次雲端檢查點</button>':'')+'<label>選擇 '+year+' 年度的備份<input id="backup-file" type="file" accept=".json,application/json"></label><button type="button" id="backup-import" class="primary">匯入至目前空白年度</button><button type="button" id="backup-merge">補回清理前備份（不覆蓋現有項目）</button><button type="button" id="cleanup-backups">查看本機選擇保留的清理備份</button><p class="hint">目前為 '+(cloud?'雲端協作模式（共同年度）':'本機模式')+'；匯入前會再次檢查此年度沒有任何歷史紀錄。</p>','<button type="button" data-close>關閉</button>');
  $('backup-download').onclick=async()=>{try{downloadBackup(await getSnap(year));showToast('完整備份已下載')}catch(e){showToast(e.message,true)}};
  if($('cp-download'))$('cp-download').onclick=async()=>{try{const raw=await cpGet(year);if(!raw)throw Error('此年度尚無本機雲端檢查點。');downloadBackup(await decodeEnvelope(raw,year,sessionKey));showToast('檢查點已下載')}catch(e){showToast(e.message,true)}};
@@ -573,7 +774,7 @@ function openBackup(){if(saving)return;if(accessMode==='login'){openSettings();r
  $('backup-import').onclick=async()=>{if(saving)return;const f=$('backup-file').files[0];if(!f){showToast('請先選擇備份檔',true);return}if(f.size>20*1024*1024){showToast('備份超過 20 MB，為避免瀏覽器負荷已停止。',true);return}saving=true;try{const data=JSON.parse(await f.text());if(data.format!=='AnnualTrainingPlannerBackup'||data.year!==year)throw Error('備份年度或格式不符。請先切換正確年度。');const s=safeSnap(data.snapshot);latestRecords(s);for(const r of allEvents(s)){if(r.year!==year||!r.title||!r.updated_at||!r.entity_id||!/^[-a-f0-9]{20,64}$/i.test(r.entity_id)||!/^[-a-f0-9]{20,64}$/i.test(r.row_id))throw Error('備份包含無效資料。')}const transform=old=>{if(allEvents(old).length||generation(old)>0)throw Error('此年度已有資料或清理版本，請使用補回清理備份，避免覆寫。');return s};if(cloud)await writeCloud(year,cloud,transform,undefined,true);else await writeLocal(year,transform,assertForward);$('dialog').close();await refresh({quiet:true});showToast('已匯入完整年度備份')}catch(e){showToast(e.message,true)}finally{saving=false}};
 }
 $('backup').onclick=openBackup;
-$('export').onclick=()=>{if(!loaded){showToast('尚未載入資料',true);return}const courses=activeCourses(),qs=s=>{s=String(s??'');if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};const data=[['課程體系','負責人',...Array.from({length:12},(_,i)=>(i+1)+'月')],...sortRows().map(r=>[r.title,r.owner,...Array.from({length:12},(_,i)=>courses.filter(c=>c.row_id===r.entity_id&&c.month===i+1).map(c=>c.title+(requirementsText(c)?'【'+requirementsText(c)+'】':'')+(c.note?'（'+c.note+'）':'')).join('\n'))])];const f=new Blob(['\uFEFF'+data.map(row=>row.map(qs).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=year+'年度課程計畫_v1.6.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
+$('export').onclick=()=>{if(!loaded){showToast('尚未載入資料',true);return}const courses=activeCourses(),qs=s=>{s=String(s??'');if(/^[=+\-@\t\r]/.test(s))s="'"+s;return '"'+s.replace(/"/g,'""')+'"'};const data=[['課程體系','負責人',...Array.from({length:12},(_,i)=>(i+1)+'月')],...sortRows().map(r=>[r.title,r.owner,...Array.from({length:12},(_,i)=>courses.filter(c=>c.row_id===r.entity_id&&c.month===i+1).map(c=>c.title+(requirementsText(c)?'【'+requirementsText(c)+'】':'')+(c.note?'（'+c.note+'）':'')).join('\n'))])];const f=new Blob(['\uFEFF'+data.map(row=>row.map(qs).join(',')).join('\r\n')],{type:'text/csv;charset=utf-8'}),a=document.createElement('a');a.href=URL.createObjectURL(f);a.download=year+'年度課程計畫_v1.7.csv';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000)};
 $('dialog').addEventListener('close',()=>{if(modal?.timer)clearTimeout(modal.timer);modal=null});
 $('dialog').addEventListener('cancel',e=>{if(modal?.auto){e.preventDefault();requestEditorClose(modal)}else if(saving)e.preventDefault()});
 window.addEventListener('beforeunload',e=>{if(modal?.auto&&(modal.busy||modal.dirty)){e.preventDefault();e.returnValue=''}});
@@ -587,14 +788,14 @@ function updateOverviewStats(rows,courses){
  $('focus-title').textContent=year+' 年度課程計畫｜全畫面總覽';
  $('focus-summary').textContent=loaded?rows.length+' 個體系・'+courses.length+' 門課程・'+new Set(courses.map(c=>c.month)).size+'/12 個月份已安排':'等待資料載入';
 }
-function fitScale(width){return Math.max(.65,Math.min(1,(Math.max(0,width)-2)/1450))}
+function fitScale(width,mode=scheduleMode){const base=mode==='count'?1050:mode==='compact'?1250:1450;return Math.max(.65,Math.min(1,(Math.max(0,width)-2)/base))}
 function updateGridView({resetHorizontal=false}={}){
  const panel=$('planner-panel'),scroll=$('table-scroll'),table=$('calendar');
  const oldScale=appliedScale||1,oldLeft=scroll.scrollLeft,oldTop=scroll.scrollTop;
  const w=scroll.clientWidth||panel.clientWidth||window.innerWidth;
- const factor=gridFit?fitScale(w):Math.min(1.6,Math.max(.65,gridLevel/100));
+ const factor=gridFit?fitScale(w,scheduleMode):Math.min(1.6,Math.max(.65,gridLevel/100));
  appliedScale=factor;table.style.setProperty('--calendar-scale',String(factor));
- panel.classList.toggle('grid-compact',compactView);
+ panel.classList.toggle('grid-compact',compactView);applyModeUI();
  $('zoom-label').textContent=Math.round(factor*100)+'%';
  $('grid-fit').setAttribute('aria-pressed',String(gridFit));
  $('grid-density').setAttribute('aria-pressed',String(compactView));
@@ -648,6 +849,8 @@ function initOverview(){
  $('grid-minus').onclick=()=>changeZoom(-10);
  $('grid-plus').onclick=()=>changeZoom(10);
  $('grid-fit').onclick=()=>{gridFit=true;persistView();updateGridView({resetHorizontal:true})};
+ for(const mode of ['count','compact','full'])$('mode-'+mode).onclick=()=>setScheduleMode(mode);
+ $('heat-toggle').onclick=()=>{if(dragState||$('dialog').open)return;heatEnabled=!heatEnabled;persistMode();applyModeUI()};
  $('grid-density').onclick=()=>{compactView=!compactView;compactChosen=true;persistView();updateGridView()};
  document.addEventListener('fullscreenchange',()=>{updateNativeFullscreenButton();updateGridView()});
  document.addEventListener('keydown',e=>{if(e.key==='Escape'&&focusView&&!$('dialog').open&&!document.fullscreenElement){setFocusView(false);e.preventDefault()}});
@@ -752,7 +955,7 @@ function confirmCleanup(plan){
  const what=isPurge?'永久刪除':'精簡歷史';
  const rows=plan.affected.filter(r=>r.kind==='row').length,courses=plan.affected.filter(r=>r.kind==='course').length;
  const list=isPurge?'<div class="history-list">'+plan.affected.map(r=>'<div class="history-entry"><span class="pill">'+(r.kind==='row'?'體系':r.month+' 月')+'</span><strong>'+esc(r.title)+'</strong></div>').join('')+'</div>':'';
- setDialog(year+' 年度｜確認'+what,'<div class="cleanup-warning"><b>此操作會真正減少 '+plan.keys.length+' 筆 Firebase／本機版本紀錄。</b><br>'+(isPurge?'將刪除 '+rows+' 個體系及 '+courses+' 門課程的所有歷史。':'保留目前的課程、體系、排序與可還原的回收桶項目，移除不再需要的舊版本。')+'<br>清理後舊版 v1.4 將無法再讀寫已清理的年度。請先請同仁完成打字並重新整理為最新 v1.6。</div>'+list+'<label class="check-line"><input id="keep-cleanup-backup" type="checkbox">保留本次清理前的本機備份（選填，可於備份功能查看、下載或補回）</label><p class="hint">未勾選即不額外保留清理前備份；永久刪除後無法從回收桶還原。請自行確認是否需要保留。</p><label>請輸入「'+what+'」確認<input id="cleanup-confirm" autocomplete="off" placeholder="'+what+'"></label>', '<button type="button" id="cleanup-back">返回回收桶</button><button class="danger" type="button" id="cleanup-go" disabled>確認'+what+'</button>',true);
+ setDialog(year+' 年度｜確認'+what,'<div class="cleanup-warning"><b>此操作會真正減少 '+plan.keys.length+' 筆 Firebase／本機版本紀錄。</b><br>'+(isPurge?'將刪除 '+rows+' 個體系及 '+courses+' 門課程的所有歷史。':'保留目前的課程、體系、排序與可還原的回收桶項目，移除不再需要的舊版本。')+'<br>清理後舊版 v1.4 將無法再讀寫已清理的年度。請先請同仁完成打字並重新整理為最新 v1.7。</div>'+list+'<label class="check-line"><input id="keep-cleanup-backup" type="checkbox">保留本次清理前的本機備份（選填，可於備份功能查看、下載或補回）</label><p class="hint">未勾選即不額外保留清理前備份；永久刪除後無法從回收桶還原。請自行確認是否需要保留。</p><label>請輸入「'+what+'」確認<input id="cleanup-confirm" autocomplete="off" placeholder="'+what+'"></label>', '<button type="button" id="cleanup-back">返回回收桶</button><button class="danger" type="button" id="cleanup-go" disabled>確認'+what+'</button>',true);
  $('cleanup-confirm').oninput=()=>{$('cleanup-go').disabled=$('cleanup-confirm').value.trim()!==what};
  $('cleanup-back').onclick=openTrash;
  $('cleanup-go').onclick=async()=>{
